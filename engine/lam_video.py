@@ -8,6 +8,8 @@ Phong cách: một tấm bảng lớn, máy quay lia theo lời đọc, nét đe
 chữ viết tay từng nét, máy quay phóng vào chỗ quan trọng, cuối mỗi chương lùi ra xem toàn cảnh.
 """
 import json, math, os, re, subprocess, sys, wave
+try: sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
+except Exception: pass
 import numpy as np
 import cv2
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -28,7 +30,7 @@ SCX, SCY = 540, 830                       # tâm vùng nội dung trên màn hì
 SUB_Y = 1440
 VIEW0, VIEW1 = 300, 1372                   # phần bảng không bị dải tên phim và phụ đề che
 PER_CHAPTER = 8                           # tối đa số ô nội dung trên một bảng
-DEFAULT_PHONE = 'Hotline/Zalo: 0912 434 666'
+DEFAULT_PHONE = ''
 GAP = 0.32                                # nghỉ giữa các ô
 OVERVIEW = 1.15                           # lùi máy xem toàn cảnh cuối chương (ngắn + có tiếng vút để không bị hẫng)
 LEAD = 0.25
@@ -132,14 +134,33 @@ def tts_all(texts, voice, work):
         subprocess.run([FF, '-v', 'error', '-y', '-i', src, '-ac', '1', '-ar', '24000', '-t', '15', ref], check=True)
         job = {'texts': texts, 'outs': outs, 'ref_audio': ref}
     json.dump(job, open(jf, 'w', encoding='utf-8'), ensure_ascii=False)
-    p = subprocess.run([sys.executable, os.path.join(HERE, 'vieneu_worker.py'), jf], capture_output=True, text=True)
-    log(p.stdout[-2000:])
-    VOICES[:] = [l.split('\t', 1)[1] for l in p.stdout.splitlines() if l.startswith('VOICE\t')]
-    picked = [l.split('\t', 1)[1] for l in p.stdout.splitlines() if l.startswith('PICKED\t')]
+    env = dict(os.environ, PYTHONUTF8='1', PYTHONIOENCODING='utf-8')
+    proc = subprocess.Popen(
+        [sys.executable, '-u', os.path.join(HERE, 'vieneu_worker.py'), jf],
+        stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+        text=True, encoding='utf-8', errors='replace', env=env,
+    )
+    out_lines = []
+    for line in proc.stdout:
+        out_lines.append(line)
+        s = line.strip()
+        if s == 'STAGE load':
+            log('Đang nạp mô hình giọng đọc VieNeu-TTS (lần đầu chạy máy sẽ tự tải mô hình)...')
+        elif s.startswith('STAGE say '):
+            parts = s.split()
+            if len(parts) >= 4:
+                log(f'Đang đọc giọng ô {parts[2]}/{parts[3]}...')
+        elif s.startswith('PICKED\t'):
+            log('Giọng đọc:', s.split('\t', 1)[1])
+    err_txt = proc.stderr.read() or ''
+    rc = proc.wait()
+    full_out = ''.join(out_lines)
+    VOICES[:] = [l.split('\t', 1)[1] for l in full_out.splitlines() if l.startswith('VOICE\t')]
+    picked = [l.split('\t', 1)[1] for l in full_out.splitlines() if l.startswith('PICKED\t')]
     if picked:
         USED_VOICE[0] = picked[0]
-    if p.returncode != 0 or not all(os.path.exists(o) for o in outs):
-        raise RuntimeError('Không tạo được giọng đọc VieNeu.\n' + (p.stderr or '')[-1500:])
+    if rc != 0 or not all(os.path.exists(o) for o in outs):
+        raise RuntimeError('Không tạo được giọng đọc VieNeu.\n' + err_txt[-1500:])
     return outs
 
 
@@ -746,7 +767,7 @@ def top_band():
     im = Image.fromarray(band)
     logo = Image.open(A + 'logo.png').convert('RGBA'); logo.thumbnail((240, 122))
     im.alpha_composite(logo, (64, 140))
-    d = ImageDraw.Draw(im); f = F(34, 'Bold'); t = 'CHUYỆN DU HỌC'; tw = d.textlength(t, font=f)
+    d = ImageDraw.Draw(im); f = F(34, 'Bold'); t = 'MEDIATOP'; tw = d.textlength(t, font=f)
     d.rounded_rectangle((W - 170 - tw - 60, 164, W - 170, 226), radius=31, fill=BLUE)
     d.text((W - 170 - tw - 30, 172), t, font=f, fill='white')
     return np.asarray(im).copy()
@@ -939,7 +960,7 @@ def make_cover(b, title, outpath):
     d = ImageDraw.Draw(im)
     # nhãn chủ đề
     t = KB.khong_dau(title + ' ' + b['say'])
-    tag = 'DU HỌC ĐÀI LOAN' if 'dai loan' in t else ('DU HỌC HÀN QUỐC' if ('han quoc' in t or 'topik' in t) else 'CHUYỆN DU HỌC')
+    tag = 'DU HỌC ĐÀI LOAN' if 'dai loan' in t else ('DU HỌC HÀN QUỐC' if ('han quoc' in t or 'topik' in t) else 'MEDIATOP')
     if b.get('image', '').startswith('truong/') or re.search(r'\btap \d+', t):
         tag = 'MỖI NGÀY MỘT TRƯỜNG'
     f = F(46, 'ExtraBold'); tw = d.textlength(tag, font=f)
@@ -1033,8 +1054,8 @@ def qa_check(job, blocks, chapters, timeline, out_mp4, total, sr, tail):
                     out.append(f'Con số "{num}" (ô "{b["big"]}") không thấy trong phần KIỂM TRA nguồn. Kiểm tra lại trước khi đăng.')
     # 5) file video: đủ độ dài, có tiếng
     try:
-        r = subprocess.run([FF, '-v', 'error', '-i', out_mp4, '-map', '0:a:0', '-f', 'null', '-'], capture_output=True, text=True)
-        info = subprocess.run([FF, '-i', out_mp4], capture_output=True, text=True).stderr
+        r = subprocess.run([FF, '-v', 'error', '-i', out_mp4, '-map', '0:a:0', '-f', 'null', '-'], capture_output=True, text=True, encoding='utf-8', errors='replace')
+        info = (subprocess.run([FF, '-i', out_mp4], capture_output=True, text=True, encoding='utf-8', errors='replace').stderr or '')
         md = re.search(r'Duration: (\d+):(\d+):([\d.]+)', info)
         dur = int(md.group(1)) * 3600 + int(md.group(2)) * 60 + float(md.group(3)) if md else 0
         if abs(dur - total) > 1.0:
@@ -1057,8 +1078,8 @@ def make(job, outdir):
     if not blocks:
         raise RuntimeError('Kịch bản trống.')
     if not any(b['cta'] for b in blocks):
-        blocks.append({'big': 'Inbox Du Học Hải Dương', 'small': '', 'num': None, 'img': 'logo', 'cta': True,
-                       'say': 'Cần tư vấn, inbox Du Học Hải Dương nhé.'})
+        blocks.append({'big': 'Inbox MediaTop', 'small': '', 'num': None, 'img': 'logo', 'cta': True,
+                       'say': 'Cần tư vấn, inbox MediaTop nhé.'})
     cta = [b for b in blocks if b['cta']][-1]
     blocks = [b for b in blocks if not b['cta']] + [cta]           # ô kết luôn ở cuối
     used = []
@@ -1080,9 +1101,9 @@ def make(job, outdir):
     phone = (job['phone'] if 'phone' in job else DEFAULT_PHONE).strip()
     want_cta = job.get('cta', True)
     last = blocks[-1]
-    if want_cta or phone:                                          # ô kết luôn: Inbox Du Học Hải Dương + hotline
+    if want_cta or phone:                                          # ô kết luôn: Inbox MediaTop + hotline
         if not re.match(r'(?i)\s*(bình luận|comment)\s+\S', last['big']):    # "Bình luận SÙNG HỮU": giữ từ khóa trên bảng
-            last['big'] = 'Inbox Du Học Hải Dương'
+            last['big'] = 'Inbox MediaTop'
         last['small'] = phone or last['small']
     if want_cta:                                                   # tự thêm lời nhắc thả tim / lưu / theo dõi nếu chưa có
         low = last['say'].lower()
