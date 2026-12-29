@@ -2,3 +2,4 @@ numpy
 scipy
 playwright
 faster-whisper
+imageio-ffmpeg

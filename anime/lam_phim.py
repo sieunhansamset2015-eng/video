@@ -4,20 +4,33 @@ python anime/lam_phim.py --giong job.json tam      đọc lời, tính giờ -> 
 python anime/lam_phim.py --phan tam k              dựng khúc hình thứ k -> tam/hinh_kkk.mp4
 python anime/lam_phim.py --ghep tam out            ghép hình + tiếng -> out/<tên>.mp4, info.json
 FAKE_TTS=1: thử nhanh không cần giọng."""
-import base64, glob, json, os, re, subprocess, sys, threading, time, traceback, unicodedata
+import base64, glob, json, os, pathlib, re, subprocess, sys, threading, time, traceback, unicodedata
+try: sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
+except Exception: pass
 import numpy as np
 O = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(O, '..', 'ke_chuyen'))
 from playwright.sync_api import sync_playwright
-FF = os.environ.get('FFMPEG', 'ffmpeg'); FPS = 24; KHUC = float(os.environ.get('GIAY_KHUC', '6'))
+def _tim_ff():
+    import shutil
+    f = os.environ.get('FFMPEG')
+    if f and (os.path.isfile(f) or shutil.which(f)): return f
+    if shutil.which('ffmpeg'): return 'ffmpeg'
+    try:
+        import imageio_ffmpeg
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except Exception:
+        return 'ffmpeg'
+FF = _tim_ff(); FPS = 24; KHUC = float(os.environ.get('GIAY_KHUC', '6'))
 log = lambda *a: print(*a, flush=True)
 def mo(p):
-    a = ['--ignore-gpu-blocklist', '--allow-file-access-from-files', '--force-color-profile=srgb']; mt = dict(os.environ); mesa = glob.glob('/usr/share/vulkan/icd.d/lvp_icd*.json')
+    a = ['--ignore-gpu-blocklist', '--allow-file-access-from-files', '--force-color-profile=srgb']; mt = dict(os.environ); mesa = glob.glob('/usr/share/vulkan/icd.d/lvp_icd*.json'); kw = {}
     if os.environ.get('BO_VE') == 'egl': a += ['--use-angle=gl-egl', '--disable-accelerated-2d-canvas']; mt['LIBGL_ALWAYS_SOFTWARE'] = '1'
     elif mesa: a += ['--use-angle=vulkan', '--enable-features=Vulkan', '--disable-vulkan-surface', '--disable-accelerated-2d-canvas']; mt.update(VK_ICD_FILENAMES=mesa[0], VK_DRIVER_FILES=mesa[0])   # Mesa vẽ nhanh hơn SwiftShader 20 đến 50 lần
+    elif sys.platform == 'win32' and os.environ.get('BO_VE') != 'swiftshader': a += ['--use-angle=gl', '--enable-gpu-rasterization']; kw['channel'] = 'chromium'   # Windows: dùng OpenGL trực tiếp của card rời (tránh D3D11 fxc dịch shader SDF lâu)
     else: a += ['--use-angle=swiftshader', '--enable-unsafe-swiftshader']
-    try: b = p.chromium.launch(args=a, env=mt)
+    try: b = p.chromium.launch(args=a, env=mt, **kw)
     except Exception: b = p.chromium.launch(args=a, env=mt, channel='chrome')
-    pg = b.new_page(); pg.set_default_timeout(0); loi = []; pg.on('pageerror', lambda e: loi.append(str(e))); pg.goto(f'file://{O}/phim.html'); pg.evaluate('san()'); return b, pg, loi
+    pg = b.new_page(); pg.set_default_timeout(0); loi = []; pg.on('pageerror', lambda e: loi.append(str(e))); pg.goto(pathlib.Path(O, 'phim.html').as_uri()); pg.evaluate('san()'); return b, pg, loi
 DOC = "([s,o])=>{window.kb=docKB(s,o);return{ten:kb.ten,kieu:kb.kieu,nhac:kb.nhac,loi:kb.loi,bao:kb.bao,bai:kb.bai,canh:kb.canh.length}}"
 def tuy(job): return {'kieu': job.get('che', ''), 'giongKe': job.get('giong_ke') or None}
 def nhanh(x, k, sr): return np.frombuffer(subprocess.run([FF, '-v', 'error', '-f', 'f32le', '-ar', str(sr), '-ac', '1', '-i', '-', '-af', f'atempo={k}', '-f', 'f32le', '-'], input=x.astype(np.float32).tobytes(), capture_output=True).stdout, np.float32).copy()

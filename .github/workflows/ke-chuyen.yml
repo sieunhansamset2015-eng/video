@@ -50,7 +50,11 @@ jobs:
           key: kc-models-v1
       - name: Cai phong chu, ffmpeg
         run: |
-          for i in 1 2 3; do sudo timeout -k 5 90 apt-get update -qq && sudo timeout -k 5 240 apt-get install -y -qq ffmpeg fonts-noto-cjk && break; sleep 10; done
+          O="-o Acquire::http::Timeout=15 -o Acquire::https::Timeout=15 -o Acquire::Retries=2"
+          for i in 1 2; do
+            if [ $i = 2 ]; then sudo sed -i 's#azure\.archive\.ubuntu\.com#archive.ubuntu.com#g' /etc/apt/apt-mirrors.txt /etc/apt/sources.list /etc/apt/sources.list.d/* 2>/dev/null || true; fi
+            sudo timeout -k 5 60 apt-get update -qq $O && sudo timeout -k 5 150 apt-get install -y -qq --no-install-recommends $O ffmpeg fonts-noto-cjk && break
+          done || true
       - name: Cai thu vien
         if: steps.venv.outputs.cache-hit != 'true'
         run: |

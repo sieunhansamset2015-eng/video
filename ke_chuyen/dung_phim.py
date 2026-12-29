@@ -2,13 +2,25 @@
 """Dựng phim người que từ kịch bản.  python ke_chuyen/dung_phim.py job.json out
 job.json = {"id": "...", "script": "...", "kenh": "...", "nhac_vol": 50}
 FAKE_TTS=1: thử nhanh không cần giọng đọc."""
-import base64, difflib, json, os, re, subprocess, sys, time, unicodedata
+import base64, difflib, json, os, pathlib, re, subprocess, sys, time, unicodedata
+try: sys.stdout.reconfigure(encoding='utf-8'); sys.stderr.reconfigure(encoding='utf-8')
+except Exception: pass
 import numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter, lfilter, resample_poly
 
 HERE = os.path.dirname(os.path.abspath(__file__)); GOC = os.path.dirname(HERE); SR = 44100; FPS = 30
-FF = os.environ.get('FFMPEG', 'ffmpeg')
+def _tim_ffmpeg():
+    import shutil
+    f = os.environ.get('FFMPEG')
+    if f and (os.path.isfile(f) or shutil.which(f)): return f
+    if shutil.which('ffmpeg'): return 'ffmpeg'
+    try:
+        import imageio_ffmpeg
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except Exception:
+        return 'ffmpeg'
+FF = _tim_ffmpeg()
 def log(*a): print(*a, flush=True)
 
 # ---------------- lời đọc ----------------
@@ -67,13 +79,13 @@ def doc_giong(loi, work):
             except Exception as e: log('  lỗi giọng', i, k, e)
         if not f:                                                       # một câu hỏng không được làm hỏng cả phim
             p = os.path.join(work, f'g{i:03d}_im.wav'); n = int(SR * max(1, len(chu.split()) / 4)); wavfile.write(p, SR, np.zeros(n, np.int16)); cam.append(l['loi']); log('  BỎ QUA câu không đọc được:', l['loi'][:60]); f = [p]
-        giong_cua.append(g); tep.append((chu, f)); log(f'  giọng {i + 1}/{len(loi)} {g}: {chu[:50]}')
+        giong_cua.append(g); tep.append((chu, l['loi'], f)); log(f'  giọng {i + 1}/{len(loi)} {g}: {chu[:50]}')
     kt = []; m = None
     try:
         from faster_whisper import WhisperModel
         m = WhisperModel(os.environ.get('WHISPER', 'small'), device='cpu', compute_type='int8')
     except Exception as e: log('Không có Whisper, lấy lượt đầu.', e)
-    for i, (chu, f) in enumerate(tep):
+    for i, (chu, goc, f) in enumerate(tep):
         tot, best = -1, f[0]; nghe = ''
         if m:
             q = 0
@@ -83,7 +95,10 @@ def doc_giong(loi, work):
                     a = resample_poly(doc_wav(p), 160, 441).astype(np.float32)      # 44,1 kHz -> 16 kHz
                     s, _ = m.transcribe(np.concatenate([np.zeros(4800, np.float32), a, np.zeros(4800, np.float32)]), language='vi', beam_size=3); n = ' '.join(q.text for q in s).strip()
                 except Exception as e: log('Whisper lỗi, bỏ qua kiểm tra:', e); m = None; break
-                d = difflib.SequenceMatcher(None, so_chu(tron(chu)), so_chu(tron(n))).ratio()
+                d = max(
+                    difflib.SequenceMatcher(None, so_chu(tron(chu)), so_chu(tron(n))).ratio(),
+                    difflib.SequenceMatcher(None, so_chu(tron(goc)), so_chu(tron(n))).ratio(),
+                )
                 if d > tot: tot, best, nghe = d, p, n
                 if d > .985: break
                 if q == len(f) and tot < .92 and len(f) < LUOT + 3:          # chưa rõ chữ: đọc thêm lượt
@@ -194,7 +209,7 @@ def mo_trang(p):
     args = ['--allow-file-access-from-files', '--force-color-profile=srgb']
     try: b = p.chromium.launch(args=args)
     except Exception: b = p.chromium.launch(args=args, channel='chrome')
-    pg = b.new_page(); loi = []; pg.on('pageerror', lambda e: loi.append(str(e))); pg.goto('file://' + os.path.join(HERE, 'dung.html'))
+    pg = b.new_page(); loi = []; pg.on('pageerror', lambda e: loi.append(str(e))); pg.goto(pathlib.Path(HERE, 'dung.html').as_uri())
     pg.evaluate("Promise.all([500,600,700,800].map(w=>Promise.all([document.fonts.load(w+' 40px \"KC Chu\"','Ắ'),document.fonts.load(w+' 40px \"KC Than\"','Ắ')])).concat([document.fonts.load('40px \"KC Tay\"','Ắ')]))"); return b, pg, loi
 
 def dung(job, out):
