@@ -960,9 +960,7 @@ def make_cover(b, title, outpath):
     d = ImageDraw.Draw(im)
     # nhãn chủ đề
     t = KB.khong_dau(title + ' ' + b['say'])
-    tag = 'DU HỌC ĐÀI LOAN' if 'dai loan' in t else ('DU HỌC HÀN QUỐC' if ('han quoc' in t or 'topik' in t) else 'MEDIATOP')
-    if b.get('image', '').startswith('truong/') or re.search(r'\btap \d+', t):
-        tag = 'MỖI NGÀY MỘT TRƯỜNG'
+    tag = 'MEDIATOP MARKETING' if ('marketing' in t or 'quang cao' in t or 'thuong hieu' in t or 'xay kenh' in t) else 'MEDIATOP'
     f = F(46, 'ExtraBold'); tw = d.textlength(tag, font=f)
     d.rounded_rectangle(((W - tw) / 2 - 36, 300, (W + tw) / 2 + 36, 376), radius=38, fill=BLUE)
     d.text(((W - tw) / 2, 310), tag, font=f, fill='white')

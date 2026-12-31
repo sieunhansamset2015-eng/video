@@ -1,55 +1,31 @@
-TÊN: Ba năm ở Đài, một ngày về làng
+TÊN: Cuộc gọi lúc mười giờ đêm ở văn phòng
 NHẠC: nhẹ
+VAI: Minh = nhân viên; Tư vấn = tư vấn viên; Mẹ = mẹ quê
 
-CẢNH: xưởng Đài Loan | Nam
-[Nam: làm việc, mệt]
-KỂ: Ba năm ở Đài, hôm nào gọi về, tôi cũng bảo *con khỏe*.
-[Nam: lau mồ hôi, mệt]
-KỂ: Tan ca mười giờ đêm, áo ướt hai lần.
+CẢNH: văn phòng | Minh, Tư vấn
+[Minh: làm việc, buồn]
+KỂ: Tháng đầu khởi nghiệp mở thương hiệu riêng, ngày nào tôi cũng loay hoay tới khuya.
+Minh (buồn): Anh ơi, sản phẩm em chăm chút kỹ lắm mà đăng bài chẳng ai hỏi.
+Tư vấn (cười): Sản phẩm tốt mà chưa kể đúng câu chuyện khách cần nghe thì họ lướt qua ngay.
 
-CẢNH: chuyến tàu đêm | Nam
-[Nam: thở dài, buồn]
-KỂ: Chuyến tàu cuối, cả toa chỉ có mình tôi.
+BẢNG: Kế hoạch xoay chuyển 30 ngày | ghi chú: Ví dụ ngân sách triệu đồng
++ Tối ưu nội dung video ngắn = 8
++ Quảng cáo tệp khách chuẩn = 12
+KỂ: Anh chuyên gia MediaTop cùng tôi chia lại ngân sách, tập trung vào video thực tế.
++ Doanh thu tháng đầu = 65
+KỂ: Sau ba tuần kiên trì, những đơn hàng đầu tiên bắt đầu đều đặn đổ về.
 
-CẢNH: phòng trọ ở Đài Loan, đêm | Nam
-[Nam: ăn]
-KỂ: Bữa tối là bát mì gói, ăn cho xong.
-
-CẢNH: ký túc xá, đêm + bếp nhà quê | Nam, Mẹ
-[Nam: gọi điện, cười]
+CẢNH: văn phòng, đêm + trong nhà, mâm cơm | Minh, Mẹ
+[Minh: gọi điện, cười]
 [Mẹ: gọi điện]
-Mẹ (ấm áp): Con ăn cơm chưa?
-Nam (cười): Con ăn rồi. Có cả canh cá mẹ ạ.
-KỂ: Mẹ im một lúc.
-Mẹ (ấm áp): Canh cá mà mẹ nghe tiếng xé gói mì?
+Mẹ (cười): Muộn rồi còn chưa về ăn cơm hả con?
+Minh (cười): Nay đơn khách đặt nhiều quá, con đóng nốt mấy thùng hàng rồi về mẹ ạ!
+KỂ: Mẹ im lặng một nhịp rồi mỉm cười.
+Mẹ (cười): Ừ, bận gì thì bận, về mẹ phần canh nóng trong bếp đấy nhé.
 
-BẢNG: Một tháng của tôi | ghi chú: Ví dụ, đơn vị Đài tệ
-+ Lương làm thêm = 15.680
-+ Ăn, ở, bảo hiểm = -12.326
-KỂ: Làm thêm hai mươi giờ một tuần, trừ ăn, trừ ở.
-+ Còn lại = 3.354
-KỂ: Còn hơn ba nghìn Đài tệ, tôi bỏ riêng vào phong bì.
+CẢNH: văn phòng | Minh
+[Minh: làm việc, cười]
+KỂ: Nhìn ánh đèn văn phòng lúc mười giờ đêm, lòng tôi bỗng thấy *ấm hẳn* lại.
 
-CẢNH: sân bay | Nam
-[Nam: đi]
-KỂ: Ra trường, tôi mua *vé một chiều* về nhà.
-
-CẢNH: cổng làng, chiều | Nam
-[Nam: đi, cười]
-KỂ: Từ bến xe về, tôi đi bộ dọc đường làng.
-KỂ: Đường làng vẫn thế, chỉ có tôi là khác.
-
-CẢNH: sân nhà quê | Mẹ
-[Mẹ: làm việc]
-KỂ: Mẹ đang phơi đồ. Chưa biết gì cả.
-
-CẢNH: sân nhà quê | Mẹ, Nam
-[Nam: cười, vẫy tay]
-Nam (cười): Mẹ ơi, con về rồi!
-Mẹ (ngạc nhiên, che miệng): Ơ… thằng Nam!
-[Nam: ôm]
-KỂ: Tôi định nói nhiều lắm. Cuối cùng chẳng nói được câu nào.
-Mẹ (ấm áp): Ăn cơm chưa con?
-
-KẾT: Đi xa mấy năm, | mẹ vẫn hỏi một câu. | Mẹ bạn hay hỏi câu gì?
-NGUỒN: Con số trong bảng chỉ là ví dụ, tính theo hai mươi giờ làm thêm một tuần.
+KẾT: Đi đúng chiến lược, | nỗ lực sẽ nở hoa. | Đêm muộn nhất bạn từng thức vì công việc là mấy giờ?
+NGUỒN: Con số trong bảng là ví dụ minh họa cho chiến dịch thử nghiệm.

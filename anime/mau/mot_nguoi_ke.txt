@@ -1,45 +1,33 @@
-TÊN: Nói Xấu Bằng Tiếng Việt
+TÊN: Tưởng Khách Đi Nhầm Phòng Họp
 KIỂU: một người kể
 NHẠC: tuoi_sang
-KHUNG: NÓI XẤU NGƯỜI TA | TƯỞNG KHÔNG AI HIỂU
-VAI: Tôi = du học sinh nam; Hùng = bạn cùng phòng; Anh lạ = bạn nam tóc vàng; Bác già = bố quê
+KHUNG: TƯỞNG KHÁCH VÀO NHẦM | SUÝT MẤT HỢP ĐỒNG LỚN
+VAI: Tôi = nhân viên; Hùng = bạn cùng phòng; Anh khách = bạn nam tóc vàng; Bác bảo vệ = bố quê
 NGƯỜI KỂ: Tôi
-CẢNH: sân ga
-KỂ: Tôi từng chê một người suốt mười phút, ngay trước mặt người ta. | NỔI BẬT: Tôi (sốc, che miệng)
-KỂ: Hồi ấy tôi mới sang Đài, tiếng Trung biết đúng ba câu. | Tôi (ngơ, giơ tay)
-KỂ: Nhưng tôi phát hiện ra một thứ rất sướng. | Tôi (cười, chỉ tay)
-KỂ: Ra đường nói tiếng Việt, chẳng ai hiểu gì. | Tôi (vênh, nói); Hùng (cười, nói)
-KỂ: Thế là tôi với thằng Hùng, đi đâu cũng bình luận như xem bóng đá. | Tôi (cười, chỉ tay, nói); Hùng (cười, ôm đầu)
-KỂ: Hôm ấy hai thằng đứng chờ tàu. | Tôi (bình thường, đút túi); Hùng (bình thường)
-KỂ: Có một anh đến đứng ngay bên cạnh. | VÀO: Anh lạ (bình thường, đút túi)
-KỂ: Tóc xoăn tít, vàng khè, áo trắng, quần trắng. | Anh lạ (vênh, đút túi)
-KỂ: Thằng Hùng huých tôi. Ê, nhìn quả tóc kìa. | Hùng (cười, chỉ tay, nói); Tôi (ngơ)
-KỂ: Tôi bảo, giống gói mì tôm úp ngược. | Tôi (cười, chỉ tay, nói); Hùng (cười, ôm đầu)
-KỂ: Hùng bảo, mặc thế kia chắc đi ăn cưới về. | Hùng (cười, nói); Anh lạ (bình thường, đút túi)
-KỂ: Tôi bảo không, chắc chú rể đi lạc. | Tôi (vênh, chỉ tay, nói); Hùng (cười, che miệng)
-KỂ: Hai thằng cười sặc cả nước bọt. | Tôi (cười, ôm đầu); Hùng (cười, che miệng)
-KỂ: Lạ một cái, cứ bọn tôi nói một câu, anh ấy lại ho một tiếng. | Anh lạ (lạnh, che miệng); Tôi (ngơ)
-KỂ: Tôi còn thương. Khổ thân, chắc ông này bị cảm. | Tôi (ái ngại, nói); Anh lạ (lạnh)
-KỂ: Đúng lúc đó, điện thoại anh ấy kêu. | HÌNH: điện thoại (MẸ GỌI)
-KỂ: Anh ấy nhấc máy, nói rõ từng chữ. | Anh lạ (cười, đưa tay, nói)
-KỂ: Alo, mẹ ạ? Con đang chờ tàu. | Anh lạ (cười, đưa tay, nói); Tôi (sốc); Hùng (sốc)
-KỂ: Vâng, tóc con vẫn thế. Có hai em đang khen, giống gói mì tôm. | Anh lạ (vênh, chỉ tay, nói); Tôi (sốc, ôm đầu)
-KỂ: Tôi quay sang tìm thằng Hùng. | Tôi (sốc, run)
-KỂ: Nó đang đọc bảng giờ tàu, rất chăm chú. | Hùng (ngơ, khoanh tay)
-KỂ: Bảng ấy toàn chữ Trung. Nó có biết chữ nào đâu. | Hùng (ái ngại, khoanh tay); Tôi (giận, chỉ tay)
-KỂ: Tôi cúi gập người. Em xin lỗi anh ạ. | Tôi (khóc, cúi chào); Anh lạ (lạnh, khoanh tay)
-KỂ: Anh ấy nhìn hai thằng một lúc, rồi phì cười. | Anh lạ (cười, ôm đầu); Tôi (ngơ)
-KỂ: Anh bảo, hồi mới sang anh cũng thế, bị bắt quả tang hai lần rồi. | Anh lạ (cười, giơ tay, nói); Hùng (cười)
-KỂ: Rồi anh dặn, lần sau nói xấu ai, nhớ nói tiếng Trung. | Anh lạ (vênh, chỉ tay, nói); Tôi (ngơ)
-KỂ: Tôi bảo, nhưng bọn em đã biết tiếng Trung đâu. | Tôi (ái ngại, nói); Anh lạ (cười)
-KỂ: Từ hôm đó, hai thằng rút kinh nghiệm. | Tôi (lạnh, khoanh tay); Hùng (lạnh, khoanh tay)
-KỂ: Ra đường, chỉ được khen. | Tôi (cười, giơ tay); Hùng (cười, giơ tay)
-CẢNH: chợ đêm
-KỂ: Tối ấy đi chợ đêm, gặp một bác lớn tuổi. | VÀO: Bác già (bình thường)
-KỂ: Tôi nói to luôn. Ôi, bác này nhìn phong độ thế nhỉ! | Tôi (cười, chỉ tay, nói); Bác già (bình thường)
-KỂ: Bác quay lại, cười. | Bác già (cười)
-KỂ: Cảm ơn cháu. Cháu quê ở đâu đấy? | Bác già (cười, đưa tay, nói); Tôi (sốc, ôm đầu); Hùng (sốc, che miệng)
-KẾT: Bạn đã bị bắt quả tang | bao giờ chưa?
+CẢNH: văn phòng
+KỂ: Tôi từng suýt mời khách lớn ra khỏi phòng họp chỉ vì bộ đồ của anh ấy. | NỔI BẬT: Tôi (ngạc nhiên, che miệng)
+KỂ: Sáng hôm đó công ty tôi đón đối tác ký hợp đồng truyền thông cả năm. | Tôi (cười, chỉ tay)
+KỂ: Tôi với thằng Hùng mặc sơ mi phẳng phiu, đứng chờ từ tám giờ sáng. | Tôi (vênh, nói); Hùng (cười, nói)
+KỂ: Chín giờ kém năm, một anh mặc áo phông quần ngố bước vào sảnh. | VÀO: Anh khách (bình thường, đút túi)
+KỂ: Tóc anh ấy hơi rối, tay còn cầm cốc cà phê vỉa hè. | Anh khách (bình thường, đút túi)
+KỂ: Thằng Hùng huých tôi. Chắc anh giao hàng tìm phòng hành chính đấy. | Hùng (cười, chỉ tay, nói); Tôi (bình thường)
+KỂ: Tôi nhanh nhảu bước ra chặn trước cửa phòng họp. | Tôi (vênh, chỉ tay)
+KỂ: Anh ơi, gửi đồ thì anh đặt ở bàn lễ tân góc kia giúp em nhé. | Tôi (cười, chỉ tay, nói); Anh khách (ngạc nhiên)
+KỂ: Anh ấy mỉm cười bảo, anh vào ngồi nhờ mát vài phút thôi. | Anh khách (cười, nói); Tôi (bình thường)
+KỂ: Thằng Hùng còn tốt bụng chỉ ghế chờ ngoài hành lang cho anh ngồi. | Hùng (cười, chỉ tay, nói); Anh khách (gật đầu)
+KỂ: Bọn tôi quay vào bàn tán rôm rả về vị giám đốc sắp tới. | Tôi (cười, nói); Hùng (cười, khoanh tay)
+KỂ: Tôi còn khoe, nghe bảo sếp bên ấy kỹ tính lắm, nhìn phát biết ngay. | Tôi (vênh, nói); Hùng (ngạc nhiên)
+KỂ: Đúng chín giờ tròn, tôi bấm máy gọi cho vị giám đốc đối tác. | Tôi (cười, gọi điện)
+KỂ: Ngay lập tức, điện thoại trong túi anh áo phông ngoài cửa đổ chuông vang cả sảnh. | Anh khách (cười, gọi điện); Tôi (ngạc nhiên, ôm đầu)
+KỂ: Anh ấy bắt máy, cười tươi. Anh đang ngồi ngay ghế các em vừa chỉ đây! | Anh khách (vênh, chỉ tay, nói); Hùng (ngạc nhiên, che miệng)
+KỂ: Tôi với thằng Hùng đứng hình mất năm giây rồi vội vàng cúi gập người xin lỗi. | Tôi (buồn, cúi chào); Hùng (buồn, cúi chào)
+KỂ: Anh ấy phì cười bảo, anh hay mặc giản dị xem đối tác tiếp đón thế nào. | Anh khách (cười, vẫy tay, nói); Tôi (cười)
+KỂ: May lúc nãy hai cậu vẫn mời ghế đàng hoàng, nên hợp đồng hôm nay ký luôn! | Anh khách (mừng rỡ, nói); Tôi (mừng rỡ); Hùng (mừng rỡ)
+CẢNH: quán cà phê
+KỂ: Trưa ấy đi cà phê ăn mừng, gặp một bác lớn tuổi mặc áo giản dị ngồi cạnh. | VÀO: Bác bảo vệ (bình thường)
+KỂ: Thằng Hùng rút kinh nghiệm, đứng phắt dậy cúi chào cực kỳ trang trọng. | Hùng (cười, cúi chào); Tôi (ngạc nhiên)
+KỂ: Bác ấy hiền lành bảo. Hai chú gửi xe máy ngoài kia nhớ khóa cổ giúp bác nhé! | Bác bảo vệ (cười, chỉ tay, nói); Tôi (cười, ôm đầu); Hùng (ngạc nhiên, che miệng)
+KẾT: Đi làm dịch vụ, | đừng bao giờ nhìn mặt bắt hình dong!
 BÀI ĐĂNG:
-FACEBOOK: Mới sang Đài, tôi phát hiện ra một thứ rất sướng: ra đường nói tiếng Việt chẳng ai hiểu gì. Thế là tôi với thằng bạn cùng phòng bình luận cả thiên hạ. Cho đến hôm đứng chờ tàu, cạnh một anh tóc xoăn. Ai đi nước ngoài rồi, kể thật đi, bị bắt quả tang lần nào chưa? (Câu chuyện hư cấu)
-TIKTOK: Tưởng cả ga không ai hiểu tiếng Việt. #duhocdailoan #chuyenduhoc #duhocsinh #nguoivietodailoan #buivanbac
+FACEBOOK: Sáng hôm ấy cả nhóm đóng bộ phẳng phiu chờ đón đối tác tới ký hợp đồng truyền thông cả năm. Đúng 9 giờ kém 5, một anh mặc áo phông cầm cốc cà phê vỉa hè bước vào, tôi còn nhiệt tình chỉ anh ra bàn gửi đồ giao hàng. Làm nghề dịch vụ và kinh doanh, bạn đã bao giờ gặp pha nhìn nhầm khách VIP hú hồn như vậy chưa? (Câu chuyện hư cấu)
+TIKTOK: Tưởng khách đi giao hàng vào ngồi nhờ máy lạnh, ai ngờ là chủ doanh nghiệp ký hợp đồng lớn! #mediatop #marketing #chuyencongso #kinhdoanh #dichvukhachhang

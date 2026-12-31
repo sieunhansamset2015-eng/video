@@ -100,12 +100,12 @@ const DONG={
  'Hài hiểu lầm':'Một hiểu lầm nhỏ, vì sĩ diện mà không ai chịu nói thật, nên phình to ra thành chuyện dở khóc dở cười. Người thường, việc thường: ra mắt nhà bạn gái, mừng cưới, vay tiền, khoe con với hàng xóm. Không có kẻ ác.',
  'Tự nghĩ theo ý tưởng của tôi':''}
 if(DH){for(const k in DONG)delete DONG[k];Object.assign(DONG,{
- 'ChatGPT tự chọn':'','Ngày đầu sang Đài':'lạc đường, không biết tiếng, bữa ăn đầu tiên, nhận phòng','Làm thêm, tan ca':'ca đêm, đồng nghiệp, ông chủ, lần đầu nhận lương','Gọi điện về nhà':'nói dối là ổn, mẹ đoán ra, bố cầm máy rồi im lặng','Tiền nong, tiết kiệm':'cuối tháng hết tiền, bẻ từng khoản chi, gửi tiền về','Bạn cùng phòng':'giận nhau vì chuyện nhỏ, chăm nhau lúc ốm, chia nhau bát mì','Tình yêu xa':'lệch giờ, cuộc gọi hụt, món quà gửi về','Tết xa nhà':'giao thừa trong ca làm, nồi bánh chưng ở ký túc xá','Học hành, thi cử':'nghe giảng không hiểu, thi tiếng Trung, thuyết trình','Hiểu lầm hài hước':'nói sai tiếng Trung, gọi nhầm món, đi nhầm tàu','Đồ ăn và nỗi nhớ':'nấu món mẹ hay nấu, chợ đêm, gói gia vị giấu trong vali','Về thăm quê':'về không báo trước, làng thay đổi, bố mẹ già đi','Bão, động đất, ốm đau':'ngày bão nghỉ học, một mình đi viện, người lạ giúp đỡ','Trước ngày đi':'xếp vali, bữa cơm cuối, bố chở ra sân bay','Ra trường, chọn đường':'ở lại hay về, đi xin việc, buổi phỏng vấn'})
+ 'ChatGPT tự chọn':'','Khách hàng bất ngờ':'nhìn nhầm khách VIP, yêu cầu khó đỡ, pha xử lý phút chót','Chuyện công sở, tăng ca':'deadline gấp, họp phòng Marketing, đồng nghiệp hỗ trợ nhau','Chạy quảng cáo, xây kênh':'video bất ngờ lên xu hướng, tối ưu ngân sách, bình luận hài của khách','Khởi nghiệp, mở cửa hàng':'ngày đầu khai trương, vắng khách rồi tìm ra hướng đi đúng','Chốt hợp đồng nhớ đời':'buổi thuyết trình run rẩy, chi tiết nhỏ ghi điểm với đối tác','Gọi điện về nhà':'tăng ca muộn nói dối mẹ là nhàn lắm, bố mẹ lặng lẽ ủng hộ','Tiền nong, dòng tiền':'cuối tháng cân đối chi phí, bài học quản lý ngân sách','Đồng nghiệp cùng nhóm':'tranh luận ý tưởng căng thẳng, xong việc lại rủ nhau đi ăn','Hiểu lầm hài hước':'nhắn nhầm nhóm chat công ty, gọi nhầm tên đối tác','Bài học dịch vụ':'một lời xin lỗi chân thành giữ chân khách hàng lâu năm'})
  const chu=(e,t)=>{e.firstChild.textContent=t},an=(...a)=>a.forEach(x=>x.hidden=true)
- document.title='Chuyện du học, một người kể';document.querySelector('#dau span').textContent='CHUYỆN DU HỌC';0
- const h=document.querySelector('section[data-b="1"] h2'),a=document.createElement('a');a.href='/ke-chuyen';a.textContent='‹ Các kiểu kể chuyện khác';a.style.cssText='display:inline-block;padding:4px 0 12px;font-weight:700;color:var(--do);text-decoration:none';h.before(a);h.textContent='Chuyện du học, một người kể';h.nextElementSibling.textContent='Phim ngắn khung dọc cho TikTok và Facebook. Chép câu lệnh, dán vào ChatGPT, rồi chép kịch bản nó viết sang bước 2.'
+ document.title='MediaTop – Kể chuyện một người';document.querySelector('#dau span').textContent='MEDIATOP · KỂ CHUYỆN';0
+ const h=document.querySelector('section[data-b="1"] h2'),a=document.createElement('a');a.href='/ke-chuyen';a.textContent='‹ Các kiểu kể chuyện khác';a.style.cssText='display:inline-block;padding:4px 0 12px;font-weight:700;color:var(--do);text-decoration:none';h.before(a);h.textContent='MediaTop – Kể chuyện một người';h.nextElementSibling.textContent='Phim ngắn khung dọc cho TikTok và Facebook. Chép câu lệnh, dán vào ChatGPT, rồi chép kịch bản nó viết sang bước 2.'
  an($('chonkieu'),$('chonkieu').previousElementSibling,$('l1'),$('l4'),$('chonk'),$('khung').parentNode);$('khung').parentNode.parentNode.style.gridTemplateColumns='1fr'
- chu($('dong').parentNode,'Chủ đề');chu($('dai').parentNode,'Phim dài');$('ytuong').placeholder='Ví dụ: lần đầu đi làm thêm, nghe nhầm lời ông chủ'
+ chu($('dong').parentNode,'Chủ đề');chu($('dai').parentNode,'Phim dài');$('ytuong').placeholder='Ví dụ: tưởng khách VIP là shipper đi nhầm phòng họp'
  $('dai').replaceChildren(...[[1,'Khoảng 1 phút'],[1.5,'Khoảng 1 phút rưỡi'],[2,'Khoảng 2 phút'],[3,'Khoảng 3 phút'],[5,'Khoảng 5 phút']].map(([v,t])=>new Option(t,v)));$('dai').value=1.5;$('khung').value='doc';$('nhac').value='nhe_nhang'
  $('l2').innerHTML='Chép câu lệnh viết phim<small>Dán vào ChatGPT, nó viết luôn một kịch bản hoàn chỉnh.</small>';$('l5').innerHTML='Chép lệnh sửa cho hay hơn<small>Dán ngay sau khi nó viết xong, nếu bạn thấy còn nhạt.</small>';$('l3').innerHTML='Chép lệnh gợi ý 10 chuyện<small>Chưa biết kể gì thì dùng nút này, rồi nhắn số chuyện bạn thích.</small>';$('hoc').querySelector('summary').textContent='Học cách kể từ video đang hot'}
 Object.keys(DONG).forEach(k=>$('dong').add(new Option(k,k)))
@@ -373,17 +373,16 @@ const NHOM_DH=()=>KHO.filter(x=>x[0]==='DU HỌC').flatMap(x=>x[1].map(y=>y[1]))
 const NOI_DH=()=>Object.entries(NOI).filter(([k])=>k.startsWith('cu/')||['phong_benh_vip','quan_ca_phe','van_phong'].includes(k)).map(x=>x[1][0]).join(', ')
 const deDH=()=>{const d=$('dong').value,y=$('ytuong').value.trim(),cu=[...new Set(DS_DH)].slice(0,20);return (d&&DONG[d]?`CHỦ ĐỀ: ${d} (ví dụ: ${DONG[d]})`:'CHỦ ĐỀ: bạn tự chọn một chuyện nhỏ, đời thường, ít người kể.')+(y?`\nCHUYỆN TÔI MUỐN KỂ: ${y}`:'')+(cu.length?`\nĐÃ LÀM RỒI, đừng lặp lại: ${cu.join('; ')}.`:'')}
 const HON_DH=`CHUYỆN PHẢI NHƯ THẾ NÀO
-- Chuyện mà ai từng đi du học nghe xong cũng nói "đúng rồi, tao cũng bị". Bắt đầu từ một tình huống nhiều người gặp thật: nghe nhầm tiếng, gọi nhầm món, chia tiền điện, đổ rác, mẹ gọi video, bị bắt quả tang nói xấu bằng tiếng Việt.
-- Buồn cười là chính, vì "tôi" sĩ diện, giấu dốt hoặc phán sớm. Có thể ấm một chút ở cuối, KHÔNG bắt buộc, không cố làm người ta khóc.
-- KHÔNG viết kiểu cảm động dàn dựng: người âm thầm hy sinh rồi cuối phim mới lộ, kỷ vật của người đã mất, bệnh tật, quyển sổ bí mật, người lạ tốt bụng theo dõi giúp đỡ. Nghe là biết bịa.
+- Chuyện công sở, kinh doanh, làm Marketing, tiếp khách hàng hoặc đời sống mà người đi làm nghe xong cũng nói "đúng rồi, mình cũng từng gặp". Bắt đầu từ tình huống thực tế: nhìn nhầm khách hàng, nhắn nhầm nhóm công ty, sửa bản kế hoạch phút chót, tăng ca mẹ gọi điện, chạy quảng cáo dở khóc dở cười.
+- Buồn cười, duyên dáng là chính, vì "tôi" chủ quan, sĩ diện hoặc phán đoán sớm. Có thể ấm lòng một chút ở cuối, KHÔNG bắt buộc, không cố lấy nước mắt.
+- KHÔNG viết kiểu cảm động dàn dựng: người âm thầm hy sinh rồi cuối phim mới lộ, kỷ vật bí mật, bệnh tật bi lụy.
 - Cả phim chỉ một tình huống, để nó rắc rối dần lên hai ba nấc. Không nhảy sang chuyện khác.
-- Gần cuối có một bất ngờ vừa phải, đã gài sẵn bằng một chi tiết nhỏ ở nửa đầu. Kết bằng một câu nói hoặc việc làm buồn cười, tốt nhất là "tôi" lại dính đúng lỗi cũ.
-- Lời người này đáp người kia phải như ngoài đời: ngắn, tỉnh bơ, không triết lý. Không giảng đạo lý, không rút bài học.
+- Gần cuối có một bất ngờ vừa phải, đã gài sẵn bằng một chi tiết nhỏ ở nửa đầu. Kết bằng một câu nói hoặc việc làm thú vị, tốt nhất là "tôi" lại dính đúng bài học vừa rút ra.
+- Lời người này đáp người kia phải như ngoài đời: ngắn, tỉnh bơ, tự nhiên. Không giảng đạo lý dài dòng.
 - "Tôi" chỉ kể điều mình thấy, mình làm hoặc được người khác nói lại.
-- Không có người giàu giấu mặt, không trả thù, không kẻ ác. Không chê ngoại hình, vùng miền hay dân tộc nào.
-- Không bịa luật, học phí, mức lương, tên trường. Không quảng cáo, không hứa thu nhập, không mời đi du học.`
+- Không chê ngoại hình, vùng miền hay dân tộc nào. Không bịa số liệu pháp lý, không hứa hẹn làm giàu ảo.`
 const lenhDH=()=>{const p=+$('dai').value,chu=Math.round(p*280/10)*10,cau=Math.round(chu/12),canh=p<=1?'4 đến 6':p<=1.5?'5 đến 8':p<=2?'7 đến 10':p<=3?'9 đến 13':'14 đến 20',lat=p<=1.5?'một cú lật ở gần cuối':p<=3?'một bất ngờ nhỏ ở giữa và một cú lật ở gần cuối':'khoảng mỗi phút một bất ngờ nhỏ và một cú lật lớn ở gần cuối',phut=String(p).replace('.',',')
-return `Bạn viết phim ngắn hoạt hình cho kênh "Chuyện du học" trên TikTok và Facebook: chuyện đời thường của du học sinh Việt Nam ở Đài Loan, do MỘT NGƯỜI kể, xưng "tôi". Hãy viết một kịch bản dài khoảng ${phut} phút, tức khoảng ${chu} chữ lời kể, khoảng ${cau} câu KỂ, ${canh} cảnh, có ${lat}. Viết ĐỦ số chữ.
+return `Bạn viết phim ngắn hoạt hình cho kênh "MediaTop" trên TikTok và Facebook: chuyện đời thường công sở, kinh doanh, khách hàng và người trẻ đi làm, do MỘT NGƯỜI kể, xưng "tôi". Hãy viết một kịch bản dài khoảng ${phut} phút, tức khoảng ${chu} chữ lời kể, khoảng ${cau} câu KỂ, ${canh} cảnh, có ${lat}. Viết ĐỦ số chữ.
 
 NẾU Ở TRÊN tôi đã chọn một chuyện trong danh sách bạn gợi ý, hoặc bạn vừa phân tích một video và tôi đã chọn truyện, thì viết đúng chuyện đó.
 ${deDH()}
@@ -433,16 +432,16 @@ TRẢ VỀ: chỉ kịch bản trong MỘT khối mã, không giải thích. Nga
 BÀI ĐĂNG:
 FACEBOOK: 3 đến 5 câu kể như tâm sự, không lộ cú lật, câu cuối hỏi người đọc, ghi "(Câu chuyện hư cấu)".
 TIKTOK: 1 câu ngắn gợi tò mò, kèm 5 hashtag.`.replace('VAO_','VÀO')}
-const lenhYDH=()=>`Bạn viết phim ngắn hoạt hình cho kênh "Chuyện du học" trên TikTok và Facebook: chuyện đời thường của du học sinh Việt Nam ở Đài Loan, một người kể, xưng "tôi", mỗi phim khoảng ${String($('dai').value).replace('.',',')} phút.
+const lenhYDH=()=>`Bạn viết phim ngắn hoạt hình cho kênh "MediaTop" trên TikTok và Facebook: chuyện đời thường công sở, kinh doanh, dịch vụ khách hàng và cuộc sống người trẻ đi làm, một người kể, xưng "tôi", mỗi phim khoảng ${String($('dai').value).replace('.',',')} phút.
 
 ${deDH()}
 
 ${HON_DH}
 
 Hãy gợi ý 10 chuyện khác hẳn nhau. Mỗi chuyện 3 dòng: tên phim; chuyện gì xảy ra; câu chốt buồn cười ở cuối. Viết như kể cho bạn nghe, không viết như quảng cáo phim.
-VÍ DỤ ĐÚNG KIỂU (đã làm rồi, đừng dùng lại): hai thằng đứng ga chê anh bên cạnh bằng tiếng Việt, điện thoại anh ấy kêu: "Alo, mẹ ạ?"
-VÍ DỤ SAI KIỂU: đêm nào bà chủ cũng cho cơm thừa, hóa ra bà nấu riêng cho tôi.
-Tự bỏ ngay chuyện nào nghe sướt mướt hoặc khó tin. Nói thêm chuyện nào nhiều người gặp nhất. CHƯA viết kịch bản. Tôi sẽ nhắn số chuyện tôi chọn, rồi gửi câu lệnh viết phim.`
+VÍ DỤ ĐÚNG KIỂU (đã làm rồi, đừng dùng lại): tưởng anh mặc áo phông đi giao hàng vào nhầm phòng họp nên chỉ ra ghế chờ, lúc gọi điện đối tác thì chuông reo ngay ngoài cửa.
+VÍ DỤ SAI KIỂU: kịch bản bi lụy dàn dựng phi thực tế.
+Tự bỏ ngay chuyện nào nghe sướt mướt hoặc khó tin. Nói thêm chuyện nào dân công sở và người kinh doanh gặp nhiều nhất. CHƯA viết kịch bản. Tôi sẽ nhắn số chuyện tôi chọn, rồi gửi câu lệnh viết phim.`
 const lenhSuaDH=()=>`Hãy đóng vai người đang lướt TikTok, chưa biết gì về câu chuyện. Đọc lại kịch bản vừa viết ở trên.
 
 BƯỚC 1. Chấm từng mục theo thang 10, trích một câu làm bằng chứng: hai câu đầu có làm dừng tay không, nghe một lần có hiểu ai với ai không, chỗ hài có buồn cười thật không, chuyện có thật như ngoài đời không, có chỗ nào sướt mướt hoặc dàn dựng không, câu chốt có buồn cười không, hình có đúng việc đang kể không.

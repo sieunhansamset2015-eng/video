@@ -123,7 +123,7 @@
   <section id="tab-lam">
     <div class="card">
       <h2><span>1</span>Viết kịch bản bằng AI</h2>
-      <p class="muted">Nội dung chuẩn là quan trọng nhất. Dán thông tin chính thức anh có (trang web trường, thông báo của cơ quan nhà nước...), chọn độ dài, chép câu lệnh rồi dán vào ChatGPT hoặc Gemini.</p>
+      <p class="muted">Nội dung chuẩn là quan trọng nhất. Dán thông tin dịch vụ, sản phẩm hoặc tài liệu tham khảo anh có, chọn độ dài, chép câu lệnh rồi dán vào ChatGPT hoặc Gemini.</p>
       <details id="hotBox" style="margin-bottom:6px">
         <summary><b>Học từ video hot của kênh khác</b> (chép lời rồi viết lại của mình)</summary>
         <p class="muted">Dán link TikTok/Facebook/YouTube để lấy lời, hoặc tự dán lời vào ô. Chỉ học ý tưởng: AI sẽ viết mới hoàn toàn, kiểm tra lại số liệu, bỏ lời quảng cáo của bên kia.</p>
@@ -134,28 +134,28 @@
       </details>
       <label>Loại video</label>
       <div class="row" id="kinds">
-        <button class="chip on" data-kind="kienthuc">Kiến thức du học</button>
-        <button class="chip" data-kind="truong">Giới thiệu trường</button>
+        <button class="chip on" data-kind="kienthuc">Kiến thức Marketing & Kinh doanh</button>
+        <button class="chip" data-kind="truong">Giới thiệu Dịch vụ / Thương hiệu</button>
       </div>
       <div id="schoolBox" class="hide" style="margin-top:8px">
-        <label>Trường</label>
+        <label>Dự án / Dịch vụ / Thương hiệu</label>
         <div class="row">
           <select id="school" onchange="pickSchool()" style="flex:1"></select>
-          <input type="text" id="schoolNew" placeholder="Tên trường, ví dụ: Sùng Hữu" oninput="tenChuDe()" style="flex:1" class="hide">
+          <input type="text" id="schoolNew" placeholder="Tên dịch vụ hoặc thương hiệu, ví dụ: MediaTop" oninput="tenChuDe()" style="flex:1" class="hide">
         </div>
-        <label>Giới thiệu hệ nào</label>
+        <label>Nhóm giải pháp giới thiệu</label>
         <select id="he" onchange="tenChuDe()"></select>
         <div id="schoolInfo" class="muted"></div>
         <div id="schoolPhotos" class="row" style="margin-top:6px"></div>
         <details style="margin-top:6px">
-          <summary>Thêm ảnh thật của trường</summary>
-          <p class="muted">Chỉ dùng ảnh trường cho phép hoặc anh tự chụp. Ảnh tự thu nhỏ trước khi lưu.</p>
+          <summary>Thêm ảnh thực tế của dự án / doanh nghiệp</summary>
+          <p class="muted">Chỉ dùng ảnh doanh nghiệp sở hữu hoặc tự chụp. Ảnh tự thu nhỏ trước khi lưu.</p>
           <div class="row" style="align-items:center">
             <select id="photoKind">
-              <option value="anh_cong_truong">Cổng trường</option><option value="anh_khuon_vien">Khuôn viên</option>
-              <option value="anh_toa_nha">Tòa nhà</option><option value="anh_ky_tuc_xa">Ký túc xá</option>
-              <option value="anh_lop_hoc">Lớp học</option><option value="anh_hoat_dong_sinh_vien">Hoạt động sinh viên</option>
-              <option value="anh_logo_truong">Logo trường</option>
+              <option value="anh_cong_truong">Văn phòng / Mặt tiền</option><option value="anh_khuon_vien">Không gian làm việc</option>
+              <option value="anh_toa_nha">Tòa nhà / Chi nhánh</option><option value="anh_ky_tuc_xa">Sản phẩm / Kho hàng</option>
+              <option value="anh_lop_hoc">Phòng họp / Đào tạo</option><option value="anh_hoat_dong_sinh_vien">Đội ngũ / Sự kiện</option>
+              <option value="anh_logo_truong">Logo thương hiệu</option>
             </select>
             <input type="file" id="photoFile" accept="image/*">
             <button class="btn ghost" onclick="upPhoto()">Lưu ảnh</button>
@@ -164,7 +164,7 @@
         </details>
       </div>
       <label>Chủ đề video</label>
-      <input type="text" id="topic" placeholder="Ví dụ: TOPIK 4 được miễn chứng minh tài chính">
+      <input type="text" id="topic" placeholder="Ví dụ: 3 sai lầm chạy quảng cáo tốn tiền không ra đơn">
       <label>Độ dài</label>
       <div class="row" id="lens">
         <button class="chip" data-len="30">30 giây</button>
@@ -177,8 +177,8 @@
         <input type="number" id="lenMin" min="0.5" max="15" step="0.5" value="5" style="width:110px" oninput="preview()"> <span>phút</span>
       </div>
       <p class="muted">Độ dài này chỉ để AI biết nên viết bao nhiêu Ô. Video thật dài đúng theo kịch bản: dài bao nhiêu thì video dài bấy nhiêu, máy không cắt hay kéo dãn.</p>
-      <label>Thông tin chính thức anh có (dán nguyên văn + link nguồn)</label>
-      <textarea id="facts" placeholder="Dán nội dung thông báo, trang web trường, kèm đường link..."></textarea>
+      <label>Thông tin sản phẩm / dịch vụ / nguồn tham khảo anh có</label>
+      <textarea id="facts" placeholder="Dán thông tin dịch vụ, bảng giá, điểm mạnh sản phẩm hoặc bài viết kèm đường link..."></textarea>
       <p class="row">
         <button class="btn" id="aiBtn" onclick="aiWrite()">Claude viết kịch bản <small style="opacity:.75;font-weight:400">(cần khoá API)</small></button>
         <button class="btn or" onclick="copyPrompt()">Chép câu lệnh</button>
@@ -193,7 +193,7 @@
           <li>Bấm <b>Chép hướng dẫn trợ lý</b> bên dưới.</li>
           <li><b>ChatGPT</b> (trên máy tính hoặc chatgpt.com): GPTs → <b>Tạo</b> → tab <b>Cấu hình</b> → dán vào ô <b>Hướng dẫn</b>, đặt tên "Kịch bản MediaTop", bật <b>Tìm kiếm web</b> → <b>Tạo</b> (chọn "Chỉ mình tôi").</li>
           <li><b>Gemini</b>: Gems → <b>Gem mới</b> → dán vào ô <b>Hướng dẫn</b> → Lưu.</li>
-          <li>Từ nay chỉ cần gõ: <i>"Chủ đề: học bổng Bộ Giáo dục Đài Loan. Độ dài: 1 phút"</i>, trợ lý tự tìm nguồn và trả kịch bản đúng định dạng để dán vào bước 2.</li>
+          <li>Từ nay chỉ cần gõ: <i>"Chủ đề: 5 bước xây kênh TikTok cho doanh nghiệp. Độ dài: 1 phút"</i>, trợ lý tự biên tập và trả kịch bản đúng định dạng để dán vào bước 2.</li>
         </ol>
         <button class="btn ghost" onclick="copyGpt()">Chép hướng dẫn trợ lý</button>
       </details>
@@ -202,7 +202,7 @@
     <div class="card">
       <h2><span>2</span>Dán kịch bản và kiểm tra</h2>
       <p class="muted">Mỗi Ô cách nhau 1 dòng trống. Dòng đầu là chữ viết lên bảng: <b>chữ to | chữ nhỏ</b>. Các dòng sau là lời đọc. Đánh số ý bằng "1. ", "2. ". Ô cuối thêm <b>@logo</b>.</p>
-      <p class="row"><button class="chip" onclick="useSample()">Dùng kịch bản mẫu</button> <button class="chip" onclick="useSampleSchool()">Mẫu giới thiệu trường</button></p>
+      <p class="row"><button class="chip" onclick="useSample()">Dùng kịch bản mẫu</button> <button class="chip" onclick="useSampleSchool()">Mẫu giới thiệu dịch vụ</button></p>
       <textarea id="script" spellcheck="false" oninput="preview()"></textarea>
       <div class="stat" id="stat"></div>
       <div id="warns"></div>
@@ -270,7 +270,7 @@
     <div class="card">
       <h2>Hình còn thiếu</h2>
       <p class="muted">Ô nào trong kịch bản chưa có hình hợp sẽ được ghi vào đây (số đỏ = số lần gặp). Bấm <b>Chép câu lệnh vẽ</b>, dán vào ChatGPT/Gemini để vẽ, tải ảnh về rồi thêm vào kho ở dưới. Ý nào không cần hình thì bấm ✕.</p>
-      <div class="row"><input type="text" id="missNew" placeholder="Tự thêm ý cần vẽ (VD: ký túc xá Đài Loan)" style="flex:1"><button class="btn ghost" onclick="missAddManual()">Thêm</button></div>
+      <div class="row"><input type="text" id="missNew" placeholder="Tự thêm ý cần vẽ (VD: họp chiến lược Marketing)" style="flex:1"><button class="btn ghost" onclick="missAddManual()">Thêm</button></div>
       <div class="mchips" id="missList" style="margin-top:8px"></div>
       <p class="row" style="margin-top:10px">
         <button class="btn or" onclick="copyDraw(true)">Chép câu lệnh vẽ (lưới 4 hình / ảnh)</button>
@@ -304,10 +304,10 @@
   <section id="tab-tudien" class="hide">
     <div class="card">
       <h2>Từ điển cách đọc</h2>
-      <p class="muted">Chỉ đổi cách giọng máy đọc, chữ trên bảng giữ nguyên. Ví dụ: TOPIK → tô pích, Takming → Đức Minh.</p>
+      <p class="muted">Chỉ đổi cách giọng máy đọc, chữ trên bảng giữ nguyên. Ví dụ: MediaTop → mê đi a tóp, Marketing → ma két tinh.</p>
       <div class="row">
-        <input type="text" id="paK" placeholder="Chữ viết (VD: Yonsei)" style="flex:1">
-        <input type="text" id="paV" placeholder="Cách đọc (VD: Yôn Sê)" style="flex:1">
+        <input type="text" id="paK" placeholder="Chữ viết (VD: Facebook)" style="flex:1">
+        <input type="text" id="paV" placeholder="Cách đọc (VD: Phây búc)" style="flex:1">
         <button class="btn" onclick="paAdd()">Thêm</button>
       </div>
       <label>Tìm</label>
@@ -319,35 +319,32 @@
 </div>
 
 <script>
-const SAMPLE = `TIÊU ĐỀ: TOPIK 4 khỏi chứng minh tài chính?
-NGUỒN: Bộ Tư pháp Hàn Quốc – thông báo về visa du học sinh
+const SAMPLE = `TIÊU ĐỀ: 3 sai lầm khiến chạy quảng cáo tốn tiền không ra đơn
+NGUỒN: Cẩm nang tối ưu chiến dịch quảng cáo đa nền tảng MediaTop
 
-TOPIK 4 | khỏi chứng minh tiền?
-Có TOPIK cấp bốn, sắp không cần chứng minh tài chính khi xin visa du học Hàn?
+Chạy quảng cáo | sao vẫn vắng khách? @bam_may_tinh_chi_phi
+Vì sao nhiều doanh nghiệp chi hàng chục triệu chạy quảng cáo mỗi tháng mà vẫn lèo tèo vài tin nhắn?
 
-Bộ Tư pháp Hàn công bố | 7/10/2026 @visa_d_2_hoac_d_10
-Bộ Tư pháp Hàn Quốc đã công bố kế hoạch đổi visa cho du học sinh.
+1. Nhắm quá rộng | sai tệp khách hàng @bia_muc_tieu_trung_tam
+Một: nhắm mục tiêu quá rộng khiến ngân sách bị đốt vào người xem cho vui chứ không có nhu cầu mua thật.
 
-1. Miễn chứng minh | tài chính @so_tiet_kiem_ngan_hang
-Một: người có TOPIK cấp bốn được miễn chứng minh tài chính khi xin visa du học.
+2. 3 giây đầu | không chạm nỗi đau @bong_den_y_tuong
+Hai: ba giây đầu video giới thiệu lan man, không nêu thẳng vấn đề khách đang gặp nên bị lướt qua ngay.
 
-2. Làm thêm | = tiếng Hàn + điểm học
-Hai: điều kiện làm thêm sẽ xét theo trình độ tiếng Hàn và điểm học do trường xác nhận.
+3. Trang đích sơ sài | thiếu kịch bản chốt @quan_ly_thoi_gian
+Ba: khách bấm vào nhưng fanpage thiếu uy tín, phản hồi chậm và không có kịch bản tư vấn chốt đơn rõ ràng.
 
-3. 1 đến 3 năm | visa tìm việc
-Ba: visa tìm việc sau tốt nghiệp cho ở từ một đến ba năm, tuỳ tiếng Hàn và mức chuẩn bị.
+3 trụ cột ra đơn | cần làm đồng bộ @danhsach
+- Kịch bản video chạm đúng nhu cầu
+- Tệp khách hàng lọc theo hành vi mua
+- Quy trình chăm sóc phản hồi dưới 3 phút
+Muốn quảng cáo ra đơn bền vững, nội dung thu hút phải đi liền với tệp khách chuẩn và quy trình chốt đơn nhanh.
 
-Siết chặt | tiền cọc tăng
-Đi kèm là siết chặt: mở rộng tiền đặt cọc du học với các nước có nguy cơ cư trú trái phép cao.
+70% hiệu quả | nằm ở nội dung @tu_van_giai_thich
+Thực tế, bảy mươi phần trăm thành công của chiến dịch đến từ thông điệp nội dung đúng người, đúng thời điểm.
 
-Áp dụng khi nào? | nửa cuối năm nay
-Bộ cho biết phần tự làm được sẽ áp dụng từ nửa cuối năm nay, nhưng chưa nêu ngày cụ thể.
-
-Có TOPIK sớm | = hồ sơ càng có lợi
-Vì vậy, có TOPIK càng sớm thì làm hồ sơ càng có lợi.
-
-Bạn có TOPIK cấp mấy? | Comment hoặc inbox nhé! @logo
-Bạn đang có TOPIK cấp mấy? Comment nhé, hoặc inbox MediaTop để được tư vấn lộ trình.`;
+Cần tối ưu Marketing? | Nhắn ngay MediaTop! @logo
+Doanh nghiệp bạn đang vướng ở khâu nào? Bình luận bên dưới hoặc nhắn ngay MediaTop để được tư vấn chiến lược đa nền tảng!`;
 
 const $ = id => document.getElementById(id);
 let LEN = 60, KHO = null, PA = {}, PA_RX = null;
@@ -388,7 +385,7 @@ function schoolId() { return $('school').value === '_new' ? khongDau($('schoolNe
 function fillSchools() {
   const ids = Object.keys((KHO && KHO.truong) || {}).filter(x => x !== 'anh_cua_toi').sort();
   const cur = $('school').value;
-  $('school').innerHTML = ids.map(i => `<option value="${i}">${TEN_TRUONG[i] || i.replace(/^(tw|kr)_/, '').replace(/_/g, ' ')}</option>`).join('') + '<option value="_new">+ Trường mới...</option>';
+  $('school').innerHTML = '<option value="_new">+ Nhập tên Dịch vụ / Thương hiệu...</option>' + ids.map(i => `<option value="${i}">${TEN_TRUONG[i] || i.replace(/^(tw|kr)_/, '').replace(/_/g, ' ')}</option>`).join('');
   if (cur) $('school').value = cur;
   ids.filter(i => !TEN_TRUONG[i]).forEach(i => api('/api/truong/' + i).then(d => { if (!d.ten_vi) return; TEN_TRUONG[i] = d.ten_vi; const o = $('school').querySelector(`option[value="${i}"]`); if (o) o.textContent = d.ten_vi; }).catch(() => {}));
   pickSchool();
@@ -401,7 +398,7 @@ async function pickSchool() {
   const photos = (KHO.truong || {})[id] || [];
   $('schoolPhotos').innerHTML = photos.map(f => `<img src="/img/a/truong/${id}/${f}" title="${f}" style="width:70px;height:52px;object-fit:cover;border-radius:6px">`).join('') || '<span class="muted">Chưa có ảnh thật, máy sẽ dùng hình vẽ trong kho.</span>';
   tenChuDe();
-  if (!id || isNew) { $('schoolInfo').textContent = 'Trường mới: gõ tên trường, chọn hệ. Dán link trang chính thức vào ô thông tin bên dưới thì AI tìm chắc hơn, không có cũng được.'; return; }
+  if (!id || isNew) { $('schoolInfo').textContent = 'Nhập tên thương hiệu hoặc dịch vụ, chọn nhóm giải pháp và dán thông tin vào ô bên dưới để AI viết sát thực tế nhất.'; return; }
   let d = {}; try { d = await api('/api/truong/' + id); } catch (e) { /* bỏ qua */ }
   if (d && d.muc) {
     const lines = Object.entries(d.muc).filter(([k, v]) => v && v.gia_tri).map(([k, v]) => `- ${k}: ${v.gia_tri}${v.nam_hoc ? ' (' + v.nam_hoc + ')' : ''}${v.nguon ? ' [nguồn: ' + v.nguon + ']' : ''}`);
@@ -436,15 +433,14 @@ function lenSeconds() { return LEN || Math.max(20, Math.round((+$('lenMin').valu
 
 // ---------------- câu lệnh cho AI ----------------
 const RULES = `QUY TẮC NỘI DUNG (bắt buộc):
-1. BẬT TÌM KIẾM WEB. Mở và đọc trực tiếp trang nguồn chính thức (website trường, Bộ Giáo dục, Bộ Tư pháp, Văn phòng Kinh tế Văn hoá Đài Bắc, Đại sứ quán, Cục Xuất nhập cảnh...). Không dùng trí nhớ cho con số.
-2. Mỗi con số, ngày tháng, số tiền, điều kiện trong kịch bản phải có trong trang bạn đã mở. Không có thì bỏ hẳn, không đoán, không làm tròn khác đi.
-3. Ưu tiên thông tin mới nhất; nếu trang không ghi năm áp dụng thì nói rõ trong phần KIỂM TRA.
-4. Văn nói tự nhiên, câu ngắn, thân thiện với học sinh và phụ huynh. Không hứa hẹn kiểu "chắc chắn đỗ", "100% miễn phí".
-5. Ô đầu là câu hỏi hoặc điều bất ngờ gây tò mò ngay 3 giây đầu. Ô cuối là lời kêu gọi comment hoặc inbox MediaTop.
+1. Dựa sát vào dữ liệu thực tế người dùng cung cấp hoặc kiến thức Marketing / Kinh doanh / Báo cáo thị trường chính thống (bật tìm kiếm web nếu cần tra số liệu báo cáo nền tảng Meta, TikTok, Google...). Không tự bịa số liệu thống kê không có căn cứ.
+2. Mỗi con số, mốc thời gian, chi phí hoặc cam kết dịch vụ đưa vào kịch bản phải chính xác, rõ ràng và minh bạch.
+3. Văn nói tự nhiên, gãy gọn, thực chiến, gần gũi với chủ doanh nghiệp, người kinh doanh và khách hàng. Không hứa hẹn phóng đại kiểu "cam kết 100% giàu ngay", "ra nghìn đơn sau 1 đêm".
+4. Ô đầu là câu hỏi chạm đúng nỗi đau hoặc con số gây tò mò ngay 3 giây đầu. Ô cuối là lời kêu gọi bình luận hoặc nhắn tin (inbox) MediaTop để được tư vấn giải pháp.
 
 ĐỊNH DẠNG (giữ đúng tuyệt đối; chữ thường; không markdown, không dấu * #, không emoji, không đánh số "Ô 1"):
 TIÊU ĐỀ: (một dòng)
-NGUỒN: (một dòng duy nhất: tên cơ quan + link; nhiều nguồn thì ngăn bằng dấu ;)
+NGUỒN: (một dòng duy nhất: nguồn tài liệu hoặc tên giải pháp MediaTop)
 (một dòng trống)
 CHỮ TO | chữ nhỏ
 Lời đọc của Ô, 1–2 câu.
@@ -454,119 +450,76 @@ Lời đọc của Ô, 1–2 câu.
 Không tự thêm @tên hình nào khác (phần mềm tự chọn hình), trừ @logo và 3 kiểu ô đặc biệt dưới đây. Lời đọc luôn nằm ở dòng riêng bên dưới dòng CHỮ TO | chữ nhỏ.
 
 3 KIỂU Ô ĐẶC BIỆT (dùng khi hợp nội dung, mỗi video 1–2 ô, mỗi dòng nội dung tối đa 30 ký tự):
-- So sánh 2 thứ (2 hệ, 2 nước, 2 visa): dòng đầu "CHỮ TO | chữ nhỏ @sosanh", tiếp theo dòng "- Cột trái | Cột phải" (tên 2 thứ), rồi 2–4 dòng "- Tiêu chí: giá trị trái | giá trị phải", cuối cùng là lời đọc.
-- Các bước theo thứ tự (thủ tục, quy trình): dòng đầu "CHỮ TO | chữ nhỏ @cacbuoc", tiếp theo 3–5 dòng "- Bước ...", rồi lời đọc.
-- Danh sách cần có (giấy tờ, điều kiện, đồ cần mang): dòng đầu "CHỮ TO | chữ nhỏ @danhsach", tiếp theo 3–5 dòng "- ...", rồi lời đọc.
+- So sánh 2 cách làm (Tự làm rời rạc vs Hệ thống bài bản, Kênh cũ vs Đa nền tảng): dòng đầu "CHỮ TO | chữ nhỏ @sosanh", tiếp theo dòng "- Cột trái | Cột phải", rồi 2–4 dòng "- Tiêu chí: giá trị trái | giá trị phải", cuối cùng là lời đọc.
+- Các bước triển khai (quy trình 4 bước, lộ trình xây kênh): dòng đầu "CHỮ TO | chữ nhỏ @cacbuoc", tiếp theo 3–5 dòng "- Bước ...", rồi lời đọc.
+- Danh sách cần có (checklist tối ưu, điều kiện cần chuẩn bị): dòng đầu "CHỮ TO | chữ nhỏ @danhsach", tiếp theo 3–5 dòng "- ...", rồi lời đọc.
 
-Quy tắc chữ trên bảng: chữ to tối đa 18 ký tự, đặt con số hoặc từ khoá quan trọng nhất vào đây (ví dụ "40.000 Đài tệ"); chữ nhỏ tối đa 28 ký tự. Ý liệt kê thì bắt đầu dòng bằng "1. ", "2. ", "3. ". Không lặp ý giữa các Ô.
-Quy tắc lời đọc: viết số bằng chữ khi đọc (bốn mươi nghìn Đài tệ, ngày bảy tháng mười); tên trường nước ngoài viết kèm tên tiếng Việt nếu có.
+Quy tắc chữ trên bảng: chữ to tối đa 18 ký tự, đặt con số hoặc từ khoá quan trọng nhất vào đây (ví dụ "70% hiệu quả"); chữ nhỏ tối đa 28 ký tự. Ý liệt kê thì bắt đầu dòng bằng "1. ", "2. ", "3. ". Không lặp ý giữa các Ô.
+Quy tắc lời đọc: viết số bằng chữ khi đọc (năm mươi triệu đồng, bảy mươi phần trăm); câu ngắn gọn dễ nghe.
 
-Sau kịch bản, viết dòng "KIỂM TRA", rồi với MỖI con số/ngày tháng: ghi con số, link trang nguồn, và trích nguyên văn câu trong trang chứa con số đó (giữ nguyên tiếng Anh/Trung).
-TRẢ VỀ toàn bộ (kịch bản và phần KIỂM TRA) trong MỘT khối mã, để dấu "- " đầu dòng không bị đổi. Sau dòng @sosanh, @cacbuoc, @danhsach viết các dòng "- " ngay, không để dòng trống.
-Trước khi trả lời, tự soát: đúng định dạng chưa, số Ô và độ dài đúng yêu cầu chưa, mọi con số đã có câu trích chưa.`;
+TRẢ VỀ toàn bộ kịch bản trong MỘT khối mã, để dấu "- " đầu dòng không bị đổi. Sau dòng @sosanh, @cacbuoc, @danhsach viết các dòng "- " ngay, không để dòng trống.
+Trước khi trả lời, tự soát: đúng định dạng chưa, số Ô và độ dài đúng yêu cầu chưa.`;
 
-// ---- câu lệnh riêng cho video giới thiệu trường, theo từng hệ
+// ---- câu lệnh riêng cho video giới thiệu dịch vụ / thương hiệu
 const HE = {
-  ngonngu: { ten: 'Hệ ngôn ngữ (học tiếng)', chu: 'hệ ngôn ngữ', nguoi: 'người muốn học tiếng trước, chưa đủ điều kiện vào đại học, hoặc muốn thử sống ở nước ngoài', hoi: ['Lớp tiếng học ở cơ sở nào, có khác địa chỉ chính của trường không, đi lại bằng gì', 'Một năm mấy kỳ, mỗi kỳ mấy tuần, mỗi tuần mấy giờ, chia mấy trình độ', 'Học phí một kỳ của đúng lớp dành cho người xin visa du học tiếng, đã gồm những gì', 'Các khoản khác: bảo hiểm, giáo trình, phí đăng ký, đặt cọc', 'Ký túc xá: nằm ở đâu so với chỗ học, phòng mấy người, giá bao nhiêu, có chắc còn chỗ không', 'Ngày khai giảng và HẠN NỘP HỒ SƠ dành cho người cần xin visa', 'Điều kiện đầu vào và giấy tờ', 'Học bổng: tiền, số suất, và ĐIỀU KIỆN KÈM THEO (học mấy kỳ mới được xét, có được nhận hai loại cùng lúc không)', 'Quy định dễ bị đuổi hoặc mất học phí: vắng bao nhiêu giờ, làm thêm khi chưa có giấy phép', 'Học xong có thể đi tiếp hướng nào'] },
-  daihoc: { ten: 'Hệ đại học chính quy', chu: 'hệ đại học', nguoi: 'học sinh lớp 12 hoặc đã tốt nghiệp cấp 3', hoi: ['Ngành nào NHẬN sinh viên quốc tế ở đợt đang tuyển, dạy bằng tiếng gì', 'Yêu cầu tiếng (cấp độ TOCFL, TOPIK, IELTS), học bạ, tài chính', 'Học phí MỘT KỲ của ngành đó và các khoản phí khác, áp dụng năm học nào', 'Học bổng tân sinh viên: tiền, mấy kỳ, điều kiện GIỮ học bổng', 'Hạn nộp hồ sơ từng đợt và kỳ nhập học', 'Ký túc xá: vị trí, giá, có ưu tiên năm nhất không', 'Môn học hoặc thực hành khác biệt, thực tập ở đâu', 'Điều kiện ra trường (chứng chỉ, tín chỉ)', 'Tỷ lệ hoặc số sinh viên quốc tế nếu trường công bố'] },
-  hopTac: { ten: 'Hệ vừa học vừa làm / lớp chuyên ban', chu: 'hệ vừa học vừa làm', nguoi: 'học sinh muốn có chỗ thực hành, giảm gánh nặng tiền cho gia đình', hoi: ['TÊN CHÍNH THỨC của lớp, năm tuyển, và có trong danh sách được Bộ Giáo dục nước đó duyệt không', 'Lịch học và lịch thực tập từng năm, thực tập ở doanh nghiệp nào nếu trường công bố', 'Thực tập có hưởng lương không, trường viết nguyên văn thế nào', 'Học phí và hỗ trợ từng năm (năm nào miễn, giảm, năm nào đóng đủ)', 'Yêu cầu tiếng lúc nhập học và ở từng năm sau, không đạt thì sao', 'Ràng buộc: phải làm bao lâu, đổi ngành hoặc bỏ học thì sao', 'Ký túc xá, bảo hiểm, các khoản phí khác', 'Hạn nộp, vòng phỏng vấn, giấy tờ', 'Bằng nhận được khi tốt nghiệp'] },
-  thacsi: { ten: 'Hệ thạc sĩ', chu: 'hệ thạc sĩ', nguoi: 'người đã có bằng đại học, muốn học lên hoặc chuyển hướng nghề', hoi: ['Ngành nhận sinh viên quốc tế, dạy bằng tiếng gì, mấy năm', 'Yêu cầu bằng cấp, điểm, chứng chỉ, kế hoạch nghiên cứu', 'Học phí một kỳ, phí tín chỉ', 'Học bổng, trợ giảng: tiền, thời hạn, điều kiện giữ', 'Hạn nộp hồ sơ', 'Điều kiện tốt nghiệp', 'Phòng nghiên cứu, thế mạnh thật của khoa', 'Ký túc xá'] },
-  tongquan: { ten: 'Tổng quan cả trường', chu: '', nguoi: 'học sinh và phụ huynh lần đầu nghe tên trường', hoi: ['Trường công hay tư, mạnh về ngành gì, bằng chứng là gì', 'Vị trí, đi lại', 'Có những hệ nào cho sinh viên Việt Nam', 'Học phí một kỳ của vài ngành tiêu biểu, năm học nào', 'Học bổng và điều kiện giữ', 'Yêu cầu tiếng', 'Hạn nộp gần nhất', 'Ký túc xá'] },
+  tongquan: { ten: 'Giải pháp Marketing Đa Nền Tảng tổng thể', chu: 'giải pháp Marketing đa nền tảng', nguoi: 'chủ doanh nghiệp SME, chủ cửa hàng muốn tăng trưởng bài bản', hoi: ['Vấn đề lớn nhất khách hàng đang gặp khi tự làm Marketing rời rạc', 'Giải pháp tổng thể gồm những kênh và hạng mục cốt lõi nào', 'Điểm khác biệt về chiến lược, quy trình đo lường và tối ưu chuyển đổi', 'Lộ trình triển khai từng giai đoạn cụ thể ra sao', 'Ngân sách dự kiến hoặc cách tối ưu chi phí cho doanh nghiệp', 'Cam kết minh bạch báo cáo và đồng hành thực chiến', 'Ai phù hợp nhất với gói giải pháp này'] },
+  xaykenh: { ten: 'Xây kênh Video ngắn (TikTok / Reels / Shorts)', chu: 'dịch vụ xây kênh video ngắn', nguoi: 'doanh nghiệp và cá nhân muốn xây thương hiệu và kéo khách tự nhiên qua video ngắn', hoi: ['Vì sao nhiều kênh đăng rất nhiều video nhưng không chuyển đổi ra khách mua', 'Định vị chân dung khách hàng và tuyến nội dung chủ lực', 'Quy trình lên kịch bản, sản xuất, dựng video chuẩn xu hướng', 'Tần suất đăng tải và cách tối ưu 3 giây đầu giữ chân người xem', 'Cách kết hợp nội dung giá trị và lời kêu gọi chuyển đổi khéo léo', 'Thời gian bao lâu để kênh bắt đầu vào guồng ổn định'] },
+  quangcao: { ten: 'Quảng cáo Chuyển đổi Đa kênh (Facebook / TikTok / Google)', chu: 'giải pháp quảng cáo chuyển đổi', nguoi: 'chủ shop, doanh nghiệp đang đốt tiền quảng cáo chưa hiệu quả', hoi: ['Nguyên nhân khiến quảng cáo đắt đỏ mà tỷ lệ chốt đơn thấp', 'Cách phân bổ ngân sách và thử nghiệm A/B nội dung quảng cáo', 'Kỹ thuật lọc tệp khách hàng có nhu cầu mua thật và bám đuổi đa kênh', 'Tối ưu trang đích, fanpage và quy trình phản hồi chốt sale nhanh', 'Chỉ số đo lường minh bạch theo chi phí trên từng khách hàng tiềm năng'] },
+  thuonghieu: { ten: 'Định vị & Chuẩn hóa Nhận diện Thương hiệu', chu: 'giải pháp xây dựng thương hiệu', nguoi: 'doanh nghiệp muốn nâng tầm uy tín, thoát khỏi cuộc chiến phá giá', hoi: ['Hậu quả khi thương hiệu mờ nhạt chỉ biết giảm giá để cạnh tranh', 'Chuẩn hóa hình ảnh, thông điệp và câu chuyện thương hiệu đồng bộ', 'Xây dựng điểm chạm uy tín trên Website, Fanpage, Google Maps, TikTok', 'Tăng tỷ lệ khách tin tưởng chốt đơn và giới thiệu khách mới'] },
+  sanpham: { ten: 'Giới thiệu Sản phẩm / Dịch vụ cụ thể', chu: 'sản phẩm và dịch vụ', nguoi: 'khách hàng mục tiêu đang tìm kiếm giải pháp uy tín', hoi: ['Nỗi đau cụ thể mà khách hàng đang gặp phải hàng ngày', 'Tính năng và lợi ích thực tế nổi bật nhất của sản phẩm/dịch vụ', 'So sánh trước và sau khi sử dụng giải pháp', 'Chính sách bảo hành, hậu mãi, bảng giá minh bạch', 'Hướng dẫn cách đăng ký hoặc nhận tư vấn nhanh nhất'] },
 };
 const TEN_TRUONG = {}; let CHU_DE_TU = '', FACTS_TU = '';
 $('he').innerHTML = Object.entries(HE).map(([k, h]) => `<option value="${k}">${h.ten}</option>`).join('');
 const tenTruong = () => $('school').value === '_new' ? $('schoolNew').value.trim() : (TEN_TRUONG[$('school').value] || $('school').value);
 function tenChuDe() {   // tự điền chủ đề, không đè lên chủ đề người dùng tự gõ
   if ($('topic').value.trim() && $('topic').value !== CHU_DE_TU) return;
-  const t = tenTruong(); CHU_DE_TU = t ? `Giới thiệu ${HE[$('he').value].chu ? HE[$('he').value].chu + ' ' : ''}${/^(trường|đại học|học viện|cao đẳng)/i.test(t) ? t : 'trường ' + t}` : ''; $('topic').value = CHU_DE_TU;
+  const t = tenTruong(); CHU_DE_TU = t ? `Giới thiệu ${HE[$('he').value].chu ? HE[$('he').value].chu + ' ' : ''}${t}` : ''; $('topic').value = CHU_DE_TU;
 }
-// hình trong kho hợp với bài giới thiệu trường (chỉ đưa tên nào đang có thật trong kho)
-const HINH_TRUONG = 'cong_truong_dai_hoc truong_dai_hoc truong_nao_phu_hop hoc_sinh_xem_gioi_thieu_truong hoc_sinh_ngac_nhien hoc_sinh_suy_nghi_chon_nganh hoc_sinh_tim_thong_tin_dien_thoai la_ban_dinh_huong nga_re_hai_con_duong thap_101 tau_cao_toc_dai_loan di_xe_buyt mua_the_giao_thong lac_duong giang_duong giao_su_giang_bai lop_hoc_tieng hoc_tieng_trung hoc_tieng_han nhom_hoc_tieng luyen_noi_cung_ban sach_giao_trinh_tieng the_tu_vung thi_tocfl_may_tinh chung_chi_tocfl chung_chi_topik hoc_nhu_the_nao hoc_thong_qua_du_an hoc_nghe_trong_xuong phong_thi_nghiem thuc_tap_cong_ty lam_viec_gi chuyen_nganh_hoc hoc_nganh_gi nganh_co_khi_ky_thuat nganh_cong_nghe_thong_tin nganh_dien_tu_ban_dan nganh_quan_tri_khach_san nganh_kinh_doanh_quoc_te nganh_lam_dep nganh_dau_bep nganh_logistics nganh_dieu_duong cau_lac_bo_am_nhac giao_luu_van_hoa_quoc_te quan_ly_thoi_gian ke_hoach_hoc_tap dong_hoc_phi phi_cho_truong bam_may_tinh_chi_phi chi_phi_du_hoc bo_me_lo_hoc_phi so_chi_tieu_hang_ngay the_bao_hiem_y_te hoc_bong nhan_tien_hoc_bong nhan_giay_khen diem_chuyen_can bang_diem ky_tuc_xa_dai_loan ky_tuc_xa_han_quoc phong_ky_tuc_xa_hai_nguoi phong_tro don_dang_ky_nhap_hoc ho_so_du_hoc nop_ho_so danh_sach_kiem_tra_ho_so lich_khoanh_han_chot tiec_nuoi_vi_tre_han phong_van_visa nhan_visa_vui_mung giay_phep_lam_them gioi_han_gio_lam_them lam_chui thu_canh_bao_nha_truong tu_van_vien_gio_ngon_tro_canh_bao giay_xac_nhan_so_du tuoi_18_den_22 gia_dinh_hop_ban_ke_hoach phu_huynh_lo_lang tu_van_phu_huynh bang_tot_nghiep le_tot_nghiep leo_bac_thang_muc_tieu may_bay_cat_canh chuan_bi_vali tro_ly_khoa hoc_sinh_co_don giao_vien_ban_ngu bi_om_nam_giuong'.split(' ');
-const DONG_TRUONG = `CẤM viết những câu sau, vì dán vào trường nào cũng đúng:
-- "Bạn muốn đi du học mà chưa biết chọn trường nào?", "Hôm nay MediaTop sẽ giới thiệu...", "Đến đây chắc hẳn nhiều bạn...", "Thử tưởng tượng...", "Vậy trường có gì thú vị?"
-- "vô cùng thuận tiện", "môi trường năng động", "cơ sở vật chất hiện đại", "lợi thế đáng cân nhắc", "theo thông tin của trung tâm" lặp đi lặp lại.
-- Ô chỉ để chuyển ý hoặc chỉ khuyên "hãy hỏi kỹ". Muốn khuyên thì nói rõ hỏi câu gì và vì sao.
-
-MỖI Ô PHẢI ĐỦ HAI VẾ: một sự thật cụ thể, và điều đó nghĩa là gì với người học.
-DỞ: "Mỗi kỳ học kéo dài mười một tuần, với tổng thời lượng là một trăm sáu mươi lăm giờ học."
-HAY: "Mỗi tuần mười lăm giờ, tính ra ba giờ một ngày. Vừa đủ giờ để xin visa học tiếng."
-DỞ: "Học bổng chuyên cần trị giá một nghìn Đài tệ dành cho học viên đáp ứng điều kiện."
-HAY: "Có học bổng ba nghìn Đài tệ, nhưng phải học hết một kỳ và đăng ký học tiếp mới được xét. Đừng tính vào tiền kỳ đầu."
-DỞ: "Hãy hỏi kỹ địa điểm và chi phí ký túc xá."
-HAY: "Ký túc xá mười nghìn Đài tệ một học kỳ, phòng sáu người. Nhưng lớp ở Đài Bắc, trường chính lại ở Cơ Long, nên hỏi rõ ký túc nằm bên nào kẻo mỗi ngày đi tàu đi về."
-(Ví dụ trên của một trường khác, chỉ học cách viết, không lấy số liệu.)`;
+const HINH_TRUONG = 'bong_den_y_tuong bia_muc_tieu_trung_tam bam_may_tinh_chi_phi quan_ly_thoi_gian ke_hoach_hoc_tap len_ke_hoach_giay_lon tu_van_giai_thich tu_van_dua_danh_sach_viec_can_lam tu_van_vien_cam_bang_trang tu_van_vien_livestream tu_van_vien_moi_lien_he tu_van_vien_vo_tay tu_van_vien_gio_ngon_tro_canh_bao la_ban_dinh_huong nga_re_hai_con_duong leo_bac_thang_muc_tieu chia_khoa_vang co_hoi_viec_lam danh_sach_kiem_tra_ho_so lich_khoanh_han_chot hoc_thong_qua_du_an thuc_tap_cong_ty'.split(' ');
+const DONG_TRUONG = `CẤM viết những câu sáo rỗng chung chung kiểu:
+- "Bạn đang tìm kiếm một đơn vị uy tín?", "Hôm nay chúng tôi xin giới thiệu...", "Với đội ngũ nhiệt huyết giàu kinh nghiệm..."
+- Mỗi Ô phải nêu thẳng MỘT vấn đề thực tế + MỘT giải pháp/lợi ích đo đếm được cho khách hàng hoặc doanh nghiệp.`;
 function lenhTruong() {
   const sec = lenSeconds(), cells = Math.max(5, Math.round((sec - 4) / 5.6)), words = Math.round((sec - 4 - cells * 0.35) * 4.2 / 10) * 10;
-  const h = HE[$('he').value], id = schoolId(), photos = ((KHO && KHO.truong) || {})[id] || [], facts = $('facts').value.trim(), ph = x => Math.max(1, Math.round((cells - 3) * x));
-  const hinh = HINH_TRUONG.filter(n => KHO && KHO.names.includes(n)), nay = new Date().toLocaleDateString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' });
-  const luat = RULES.replace(/5\. Ô đầu là[^\n]*\n/, '').replace(/Không tự thêm @tên hình nào khác[^\n]*\n/, 'Lời đọc luôn nằm ở dòng riêng bên dưới dòng CHỮ TO | chữ nhỏ.\n');
-  return `Bạn là người tư vấn du học lâu năm của MediaTop, nói thẳng, tính tiền kỹ cho phụ huynh, không quảng cáo hộ trường. Hãy viết kịch bản video vẽ tay dọc (TikTok/Reels) về: ${$('topic').value.trim() || 'giới thiệu ' + tenTruong()}.
-Hệ cần giới thiệu: ${h.ten}. Người xem chính: ${h.nguoi}, và bố mẹ của họ.
-Hôm nay là ${nay}.
+  const h = HE[$('he').value], id = schoolId(), photos = ((KHO && KHO.truong) || {})[id] || [], facts = $('facts').value.trim();
+  const hinh = HINH_TRUONG.filter(n => KHO && KHO.names.includes(n));
+  return `Bạn là chuyên gia chiến lược truyền thông của MediaTop (Marketing For A Bigger Tomorrow), nói thẳng vào hiệu quả thực chất và bài toán tăng trưởng của doanh nghiệp. Hãy viết kịch bản video vẽ tay dọc (TikTok/Reels/Shorts) về: ${$('topic').value.trim() || 'giới thiệu ' + (tenTruong() || 'MediaTop')}.
+Nhóm giải pháp: ${h.ten}. Người xem chính: ${h.nguoi}.
 Độ dài: ${cells} Ô kể cả Ô kết, tổng lời đọc khoảng ${words} tiếng.
 
-BƯỚC 1. TÌM THÔNG TIN TRƯỚC, chưa viết vội
-Mở trang chính thức của trường, và mở cả các TRANG CON: chương trình học, học phí, quy chế, học bổng, ký túc xá, đời sống sinh viên, hỏi đáp, thông báo mới. Phần quan trọng nhất thường nằm ở quy chế và trang ký túc xá chứ không ở trang giới thiệu. Tìm cho đủ:
+CÁC Ý TRỌNG TÂM CẦN LÀM RÕ:
 ${h.hoi.map((x, i) => `${i + 1}. ${x}`).join('\n')}
-- Đọc hết cả điều khoản, không chỉ lấy con số. Con số nào có điều kiện kèm theo thì phải nói điều kiện.
-- Không lẫn thông tin của hệ khác, cơ sở khác, năm khác. Trang tiếng Trung hoặc tiếng Hàn thường đủ hơn trang tiếng Anh.
-- Mục nào không tìm thấy thì không nói trong lời đọc, ghi vào phần CÒN THIẾU ở cuối.
 
-BƯỚC 2. CHỌN MỘT GÓC KỂ
-Tìm điều khác biệt nhất hoặc trái với suy nghĩ thường gặp về trường này: địa chỉ dễ nhầm, cách học lạ, khoản tiền ít ai nói, quy định dễ dính. Dùng nó làm Ô mở đầu, và nhắc lại ở gần cuối.
-
-BƯỚC 3. VIẾT, theo thứ tự câu hỏi trong đầu người xem
-- 1 Ô mở đầu: nói ngay điều khác biệt đó, có tên trường hoặc con số thật. Nghe 3 giây là biết video này về cái gì.
-- 1 Ô tên trường (tên Việt, chữ nhỏ ghi tên gốc) kèm hệ học và hợp với ai.
-- Khoảng ${ph(.18)} Ô: học ở đâu, ở chỗ nào, đi lại ra sao.
-- Khoảng ${ph(.22)} Ô: học cái gì, học thế nào, khác trường khác ở đâu.
-- Khoảng ${ph(.27)} Ô: tốn bao nhiêu. Cộng các khoản trường có công bố thành một con số dễ hình dung cho kỳ đầu, nói rõ gồm những khoản nào và chưa gồm khoản nào. Rồi tới học bổng kèm điều kiện.
-- Khoảng ${ph(.18)} Ô: điều kiện, hạn nộp, ngày khai giảng.
-- Khoảng ${ph(.15)} Ô: điều cần cân nhắc, nói thật, lấy từ quy định hoặc hoàn cảnh thực tế. Ai KHÔNG nên chọn trường này.
-- 1 Ô kết @logo: mời bình luận đúng MỘT từ khóa ngắn, nói rõ họ sẽ nhận được gì.
-Thiếu thông tin cho phần nào thì bỏ phần đó và rút ngắn bài, không kéo dài cho đủ Ô.
+CẤU TRÚC VIDEO:
+- 1 Ô mở đầu: chạm thẳng nỗi đau kinh doanh/marketing khiến người xem dừng lại trong 3 giây đầu.
+- Các Ô thân bài: giải quyết từng vấn đề bằng giải pháp cụ thể, kết hợp 1 Ô @sosanh hoặc @cacbuoc / @danhsach cho trực quan.
+- 1 Ô kết @logo: mời bình luận 1 từ khóa ngắn hoặc nhắn tin MediaTop để nhận tư vấn lộ trình riêng.
 
 ${DONG_TRUONG}
 
-SỐ LIỆU CŨ VÀ NGÀY THÁNG
-- Số của năm trước: chữ nhỏ ghi "mức năm ...", lời đọc nói năm đúng một lần. Không gọi là học phí hiện tại.
-- Hạn hoặc ngày khai giảng đã qua so với hôm nay thì bỏ. Còn dưới 2 tháng mà cần xin visa thì phải nhắc là gấp, hỏi trường ngay còn kịp không.
-- Tự cộng, tự nhân thì ghi phép tính trong phần KIỂM TRA. Không tự đổi ra tiền Việt nếu không tra được tỷ giá hôm nay kèm link.
+${RULES}
 
-${luat}
-${id ? `Dòng thứ 3 của kịch bản, ngay sau NGUỒN, ghi: TRƯỜNG: ${id}\n` : ''}
-HÌNH VẼ: cuối dòng "CHỮ TO | chữ nhỏ" của mỗi Ô thường, ghi một @tên_hình trong danh sách dưới, đúng với việc Ô đó nói, mỗi hình dùng một lần. Không có hình hợp thì để trống, đừng ghi hình sai ý và đừng tự nghĩ ra tên. Hình có chữ han, topik chỉ dùng cho trường Hàn Quốc; hình có chữ dai_loan, tocfl, tieng_trung, thap_101 chỉ dùng cho trường Đài Loan. Ô đã có @sosanh, @cacbuoc, @danhsach, @logo thì không thêm hình.
-${photos.length ? `Ảnh thật của trường, ưu tiên dùng: ${photos.map(f => '@' + f.replace(/\.[^.]+$/, '')).join(' ')}\n` : ''}${hinh.map(n => '@' + n).join(' ')}
+HÌNH VẼ GỢI Ý TRONG KHO (chỉ chọn hình hợp ý, Ô đã có @sosanh, @cacbuoc, @danhsach, @logo thì không gắn thêm):
+${photos.length ? `Ảnh thực tế ưu tiên dùng: ${photos.map(f => '@' + f.replace(/\.[^.]+$/, '')).join(' ')}\n` : ''}${hinh.map(n => '@' + n).join(' ')}
 
-THÔNG TIN TÔI CÓ SẴN (vẫn phải mở trang gốc kiểm lại):
-${facts || '(chưa có, hãy tự tìm trang chính thức của trường)'}
+THÔNG TIN DỊCH VỤ / SẢN PHẨM TÔI CUNG CẤP:
+${facts || '(Hãy viết theo chuẩn giải pháp Marketing đa nền tảng thực chiến của MediaTop)'}
 
-SAU PHẦN KIỂM TRA, vẫn trong khối mã, viết thêm:
-CÒN THIẾU: những mục ở Bước 1 không tìm thấy, viết thành câu hỏi để tôi gửi cho trường, kèm email hoặc điện thoại của phòng phụ trách nếu có.
-BÀI ĐĂNG FACEBOOK: 5 đến 7 dòng, mở bằng góc kể ở Bước 2, có tiền, có hạn, có điều cần lưu ý, cuối bài một từ khóa để bình luận.
-BÀI ĐĂNG TIKTOK: 1 câu kèm 5 hashtag.`;
+SAU KỊCH BẢN, vẫn trong khối mã, viết thêm:
+BÀI ĐĂNG FACEBOOK: 5 đến 7 dòng thu hút chủ doanh nghiệp, nêu rõ giá trị cốt lõi và lời kêu gọi hành động.
+BÀI ĐĂNG TIKTOK: 1 câu ngắn gợi tò mò kèm 5 hashtag (#mediatop #marketing #kinhdoanh ...).`;
 }
 async function copySuaTruong() {
   const bai = $('script').value.trim(), h = HE[$('he').value], cells = Math.max(5, Math.round((lenSeconds() - 4) / 5.6));
   if (bai.length < 200) return alert('Dán kịch bản vào bước 2 trước, rồi bấm lại nút này.');
-  const t = `Đóng vai một phụ huynh kỹ tính sắp bỏ tiền cho con đi học, tay đang lướt TikTok. Đọc kịch bản giới thiệu trường ở cuối tin nhắn này rồi làm ba bước. Hôm nay là ${new Date().toLocaleDateString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' })}.
-
-BƯỚC 1. TÌM CHỖ HỎNG, trích đúng câu:
-- Ô nào dán vào trường khác vẫn đúng, Ô nào chỉ để chuyển ý.
-- Con số nào thiếu điều kiện kèm theo làm người nghe hiểu lầm. Mở lại trang nguồn, đọc cả điều khoản quanh con số đó.
-- Hạn nào đã qua, số nào của năm cũ mà nói như hiện tại.
-- Mở các trang con của trường và cho biết bài còn bỏ sót gì trong các mục sau (${h.ten}):
-${h.hoi.map(x => '  + ' + x).join('\n')}
-
-BƯỚC 2. Chọn điều khác biệt nhất về trường này làm câu mở đầu mới.
-
-BƯỚC 3. VIẾT LẠI TOÀN BỘ còn khoảng ${cells} Ô. Bỏ Ô thừa, gộp Ô trùng ý, thêm điều bỏ sót tìm được trên trang chính thức. Phần tiền nói sớm hơn, có một con số cộng gộp cho kỳ đầu và nói rõ chưa gồm gì. Có một đến hai Ô nói thật điều cần cân nhắc.
+  const t = `Đóng vai một chủ doanh nghiệp kỹ tính đang lướt TikTok tìm giải pháp tăng trưởng doanh thu. Đọc kịch bản ở cuối tin nhắn này rồi tối ưu lại thật sắc bén:
+1. Loại bỏ toàn bộ câu chào hỏi lan man hoặc lời khen sáo rỗng.
+2. Làm nổi bật nỗi đau khách hàng ngay Ô đầu tiên và lợi ích thực tế ở từng Ô tiếp theo (${h.ten}).
+3. Viết lại trọn vẹn còn khoảng ${cells} Ô đúng chuẩn định dạng bảng trắng MediaTop, kèm BÀI ĐĂNG FACEBOOK và BÀI ĐĂNG TIKTOK trong một khối mã.
 
 ${DONG_TRUONG}
 
-${RULES.replace(/5\. Ô đầu là[^\n]*\n/, '').replace('Không tự thêm @tên hình nào khác (phần mềm tự chọn hình)', 'Giữ @tên_hình đang có nếu vẫn đúng ý, không tự nghĩ ra tên hình mới')}
-
-Ghi ngắn các chỗ hỏng ở ngoài khối mã, tối đa 8 gạch đầu dòng. Kịch bản mới, KIỂM TRA và BÀI ĐĂNG đặt trong một khối mã.
+${RULES}
 
 KỊCH BẢN HIỆN TẠI:
 ${bai}`;
@@ -577,13 +530,8 @@ function schoolPart() {
   if (KIND !== 'truong') return '';
   const id = schoolId();
   const photos = ((KHO && KHO.truong) || {})[id] || [];
-  return `
-
-ĐÂY LÀ VIDEO GIỚI THIỆU TRƯỜNG (series "Mỗi ngày một trường"). Dòng thứ 3 của kịch bản (ngay sau NGUỒN) ghi: TRƯỜNG: ${id}
-Thứ tự gợi ý: câu mở gây tò mò về trường → tên trường (tiếng Việt + tiếng Anh) → vị trí, đi lại → thế mạnh/ngành → hệ dành cho sinh viên Việt Nam → điều kiện tiếng/đầu vào → học phí (ghi rõ áp dụng cho hệ/năm nào) → học bổng → ưu điểm và lưu ý → trường hợp với ai → kêu gọi comment trường muốn xem tập sau.
-Chỉ dùng thông tin từ website chính thức của trường hoặc dữ liệu tôi cung cấp; mục nào không có thì bỏ, không đoán (đặc biệt ký túc xá, chi phí sinh hoạt).` +
-    (photos.length ? `
-Ảnh thật của trường có sẵn (gắn vào Ô phù hợp bằng cách ghi @tên ở cuối dòng chữ to | chữ nhỏ, mỗi ảnh một lần): ${photos.map(f => '@' + f.replace(/\.[^.]+$/, '')).join(', ')}` : '');
+  return `\n\nĐÂY LÀ VIDEO GIỚI THIỆU GIẢI PHÁP / DỊCH VỤ DOANH NGHIỆP CỦA MEDIATOP.` +
+    (photos.length ? `\nẢnh thực tế có sẵn: ${photos.map(f => '@' + f.replace(/\.[^.]+$/, '')).join(', ')}` : '');
 }
 function promptText() {
   if (KIND === 'truong') return lenhTruong();
@@ -594,13 +542,13 @@ function promptText() {
   const plan = `khoảng ${nice}: ${cells} Ô (${cells - 1} Ô nội dung + 1 Ô kết), tổng lời đọc khoảng ${words} tiếng` +
     (sec > 240 ? '. Video dài: chia nội dung thành các phần rõ ràng, mỗi phần khoảng 8 Ô (máy sẽ vẽ mỗi phần trên một bảng riêng)' : '');
   const facts = $('facts').value.trim();
-  return `Bạn là biên tập viên nội dung của trung tâm MediaTop (du học Đài Loan và Hàn Quốc). Hãy viết kịch bản cho một video vẽ tay dọc (TikTok/Reels) về chủ đề: ${$('topic').value.trim() || '(chủ đề)'}.
+  return `Bạn là biên tập viên nội dung chiến lược của MediaTop (Giải pháp Marketing đa nền tảng & Tăng trưởng doanh nghiệp). Hãy viết kịch bản cho một video vẽ tay dọc (TikTok/Reels/Shorts) về chủ đề: ${$('topic').value.trim() || '(chủ đề Marketing & Kinh doanh)'}.
 Độ dài: ${plan}.
 
 ${RULES}
 
-THÔNG TIN:
-${facts || '(chưa có — hãy dùng nguồn chính thức và ghi link)'}${schoolPart()}`;
+THÔNG TIN THAM KHẢO:
+${facts || '(Hãy dựa trên kiến thức Marketing thực chiến, số liệu minh bạch và bối cảnh kinh doanh tại Việt Nam)'}${schoolPart()}`;
 }
 async function aiWrite() {
   if (!$('topic').value.trim()) return alert('Gõ chủ đề video trước.');
@@ -611,20 +559,20 @@ async function aiWrite() {
   const sec = lenSeconds();
   const cells = Math.max(3, Math.round((sec - 4) / 5.6));
   const words = Math.round((sec - 4 - cells * 0.35) * 4.2 / 10) * 10;
-  const system = `Bạn là biên tập viên kịch bản video vẽ tay (dọc 9:16, TikTok/Reels) của trung tâm MediaTop (du học Đài Loan và Hàn Quốc).\n\n${RULES}`;
-  const user = `Chủ đề: ${$('topic').value.trim()}\nĐộ dài: khoảng ${sec} giây = ${cells} Ô (gồm Ô kết), tổng lời đọc khoảng ${words} tiếng.\nThông tin/nguồn tôi có:\n${$('facts').value.trim() || '(không có — hãy tự tìm nguồn chính thức)'}${schoolPart()}`;
+  const system = `Bạn là biên tập viên kịch bản video vẽ tay (dọc 9:16, TikTok/Reels/Shorts) của MediaTop (Giải pháp Marketing đa nền tảng & Tăng trưởng doanh nghiệp).\n\n${RULES}`;
+  const user = `Chủ đề: ${$('topic').value.trim()}\nĐộ dài: khoảng ${sec} giây = ${cells} Ô (gồm Ô kết), tổng lời đọc khoảng ${words} tiếng.\nThông tin/nguồn tôi có:\n${$('facts').value.trim() || '(không có — hãy biên tập theo chuẩn kiến thức Marketing thực chiến)'}${schoolPart()}`;
   $('aiBtn').disabled = true;
-  $('copyMsg').innerHTML = '<span class="spin"></span>Claude đang tìm nguồn chính thức và viết (khoảng 1–2 phút)...';
+  $('copyMsg').innerHTML = '<span class="spin"></span>Claude đang biên tập kịch bản (khoảng 1–2 phút)...';
   try {
     const j = await api('/api/viet', { method: 'POST', body: JSON.stringify({ system, user }) });
     $('script').value = j.script; preview();
-    $('copyMsg').innerHTML = '<div class="ok">Đã viết xong và dán vào bước 2. Hãy liếc phần KIỂM TRA ở cuối kịch bản trước khi tạo video.</div>';
+    $('copyMsg').innerHTML = '<div class="ok">Đã viết xong và dán vào bước 2. Hãy kiểm tra lại nội dung trước khi tạo video.</div>';
     $('script').scrollIntoView({ behavior: 'smooth' });
   } catch (e) { $('copyMsg').innerHTML = `<div class="warn">${escH(e.message)}</div>`; }
   $('aiBtn').disabled = false;
 }
 async function copyGpt() {
-  const t = `Bạn là biên tập viên kịch bản video vẽ tay (dọc 9:16, TikTok/Reels) của trung tâm MediaTop (du học Đài Loan và Hàn Quốc). Người dùng sẽ gửi chủ đề, độ dài, và có thể kèm thông tin/link. Nhiệm vụ: trả về DUY NHẤT kịch bản đúng định dạng dưới đây để dán thẳng vào phần mềm, không chào hỏi, không giải thích thêm.
+  const t = `Bạn là biên tập viên kịch bản video vẽ tay (dọc 9:16, TikTok/Reels/Shorts) của MediaTop (Giải pháp Marketing đa nền tảng & Tăng trưởng doanh nghiệp). Người dùng sẽ gửi chủ đề, độ dài, và có thể kèm thông tin sản phẩm/dịch vụ. Nhiệm vụ: trả về DUY NHẤT kịch bản đúng định dạng dưới đây để dán thẳng vào phần mềm, không chào hỏi, không giải thích thêm.
 
 ĐỘ DÀI: giọng đọc khoảng 4 tiếng mỗi giây. 30 giây ≈ 5 Ô, 1 phút ≈ 10 Ô, 2 phút ≈ 20 Ô, 3 phút ≈ 31 Ô (đã gồm Ô kết). Mỗi Ô có lời đọc khoảng 18–24 tiếng.
 
@@ -955,21 +903,19 @@ async function saveVideo(id, btn, bia) {
 // ---------------- bài đăng TikTok / Facebook / YouTube ----------------
 function hashtags(text) {
   const t = khongDau(text);
-  const tags = ['#duhochaiduong'];
-  if (/dai loan|taiwan/.test(t)) tags.push('#duhocdailoan', '#taiwan');
-  if (/han quoc|korea|topik|tieng han/.test(t)) tags.push('#duhochanquoc', '#korea');
-  if (/hoc bong/.test(t)) tags.push('#hocbong');
-  if (/visa/.test(t)) tags.push('#visa');
-  if (/topik/.test(t)) tags.push('#topik');
-  if (/lam them|vua hoc vua lam/.test(t)) tags.push('#vuahocvualam');
-  tags.push('#duhoc');
+  const tags = ['#mediatop', '#marketing'];
+  if (/quang cao|ads|facebook|tiktok/.test(t)) tags.push('#quangcao');
+  if (/xay kenh|video|xu huong|viral/.test(t)) tags.push('#xaykenh');
+  if (/thuong hieu|branding|uy tin/.test(t)) tags.push('#thuonghieu');
+  if (/ban hang|chot don|khach hang/.test(t)) tags.push('#banhang');
+  tags.push('#kinhdoanh');
   return [...new Set(tags)];
 }
 function makePosts(scriptText) {
   const d = parse(scriptText || '');
   const bl = d.blocks.filter(b => !b.cta);
   const cta = d.blocks.find(b => b.cta);
-  const title = d.title || (bl[0] ? bl[0].big : 'Video du học');
+  const title = d.title || (bl[0] ? bl[0].big : 'Video MediaTop');
   const contact = (localStorage.getItem('hdvt_contact') || '').trim();
   const tags = hashtags(scriptText);
   const hook = bl[0] ? bl[0].say : title;
@@ -1085,17 +1031,16 @@ async function nhacUpload() {
 
 // ---------------- kho ảnh: hình còn thiếu, câu lệnh vẽ, tải ảnh lên ----------------
 const MISS_MIN = 1.5;                         // điểm khớp dưới mức này = kịch bản chưa có hình hợp
-const STYLE_DRAW = `You will draw illustrations for whiteboard hand-drawn explainer videos of a Vietnamese study-abroad center (MediaTop). Keep EVERY image in exactly this same style:
+const STYLE_DRAW = `You will draw illustrations for whiteboard hand-drawn explainer videos of a Vietnamese multi-platform marketing agency (MediaTop). Keep EVERY image in exactly this same style:
 - Hand-drawn marker doodle, thick clean black outlines, simple flat colors only: royal blue #2046AA, red #D62632, orange #EE8014, light grey, natural skin tone. No shading, no gradients.
 - Plain pure white background. No floor shadow, no frame, no border.
 - NO text, NO letters, NO numbers, NO logos, NO watermark anywhere (signs and papers stay blank).
 - Subject centered, generous white space around.
 - Recurring characters (draw them the same every time):
-  * "Consultant man": young Vietnamese man, short neat black hair, royal blue polo shirt, dark trousers, red name badge on a red lanyard.
-  * "Consultant woman": young Vietnamese woman, long black ponytail with small orange bow, royal blue blouse, dark pencil skirt, red name badge.
-  * "Student Nam": Vietnamese teenage boy, short black hair, royal blue polo shirt, jeans, orange backpack.
-  * "Student Lan": Vietnamese teenage girl, black hair with orange bow, royal blue polo shirt, dark skirt.
-  * "Parents": Vietnamese mother (bun hair, purple blouse) and father (short hair, grey shirt), around 45 years old.
+  * "Consultant man": young Vietnamese marketing specialist, short neat black hair, royal blue polo shirt, dark trousers, red name badge on a red lanyard.
+  * "Consultant woman": young Vietnamese marketing specialist, long black ponytail with small orange bow, royal blue blouse, dark pencil skirt, red name badge.
+  * "Business owner": Vietnamese entrepreneur around 30-40 years old, casual smart shirt, holding a tablet or notebook.
+  * "Customer": friendly Vietnamese shopper or client holding a smartphone.
 - The ideas below are written in Vietnamese: understand the meaning and draw ONE clear scene or object that shows it (no words in the picture).`;
 const missGet = () => { try { return JSON.parse(localStorage.getItem('hdvt_miss') || '[]'); } catch (e) { return []; } };
 const missSet = a => localStorage.setItem('hdvt_miss', JSON.stringify(a.slice(0, 80)));

@@ -31,10 +31,10 @@ canvas{width:100%;border-radius:12px;background:repeating-conic-gradient(#eee 0 
 @media(min-width:761px){footer{left:216px}header{padding:14px max(20px,(100% - 1400px)/2)}main{max-width:1440px;padding:20px 20px 120px}}@media(min-width:761px) and (max-width:1100px){footer{left:76px}}
 </style>
 <div id=login class=an><div><h2>Phim Hay</h2><p>Nhập mật khẩu của trang (giống trang Vẽ Tay).</p><input id=pw type=password autocomplete=current-password><button class=green id=enter style="width:100%">Vào</button><p class=err id=pwErr></p></div></div>
-<header><div>▶　Phim Hay <em>web</em></div><small style="color:#bbd9cf">Dựng trên máy chủ GitHub · giọng VieNeu</small></header>
+<header><div>▶　MediaTop · Phim Hay <em>2D</em></div><small style="color:#bbd9cf">Dựng trên máy chủ GitHub · giọng VieNeu</small></header>
 <main><section>
 <details id=gptBox><summary>✍ Viết kịch bản bằng ChatGPT</summary>
-<label>Chủ đề hoặc cốt truyện<textarea id=topic style="height:110px;font-size:15px" placeholder="Ví dụ: Nam sang Đài Loan được một tháng, lần đầu gọi video về nhà đúng bữa cơm. Mẹ vẫn lấy ba cái bát..."></textarea></label>
+<label>Chủ đề hoặc cốt truyện<textarea id=topic style="height:110px;font-size:15px" placeholder="Ví dụ: Nam mở cửa hàng kinh doanh đầu tiên, sau bao ngày vắng khách cuối cùng cũng chốt được đơn hàng lớn và gọi điện về khoe bố mẹ..."></textarea></label>
 <nav><label>Độ dài<select id=len><option value=1>Khoảng 1 phút</option><option value=3 selected>Khoảng 3 phút</option><option value=6>Khoảng 6 phút</option></select></label><label>Giọng văn<select id=tone><option>ấm áp, cảm động</option><option>hài hước, đời thường</option><option>căng thẳng, kịch tính</option><option>bí ẩn</option></select></label></nav>
 <button class=green id=copyGpt style="width:100%">Chép câu lệnh cho ChatGPT</button>
 <p>Dán vào ChatGPT hoặc Gemini, rồi chép kịch bản trả về vào ô Kịch bản bên dưới. Câu lệnh tự cập nhật theo nhân vật, bối cảnh có trong phần mềm.</p></details>
@@ -174,7 +174,7 @@ function gptPrompt(){
  return `Bạn là biên kịch và đạo diễn phim hoạt hình 2D ngắn tiếng Việt (giọng miền Bắc). Viết MỘT kịch bản theo đúng định dạng máy đọc dưới đây. Phần mềm tự dựng hình, giọng đọc, nhấp miệng, góc máy, nhạc và phụ đề từ kịch bản này.
 
 CHỦ ĐỀ / CỐT TRUYỆN:
-${$('topic').value.trim()||'(tự nghĩ một câu chuyện đời thường về du học sinh Việt Nam và gia đình ở quê)'}
+${$('topic').value.trim()||'(tự nghĩ một câu chuyện gần gũi về kinh doanh, công việc và gia đình cho kênh MediaTop)'}
 
 YÊU CẦU NỘI DUNG
 - Độ dài khoảng ${min} phút, tức khoảng ${words} chữ lời thoại (cả phim).

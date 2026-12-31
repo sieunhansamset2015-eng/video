@@ -1,82 +1,73 @@
-TÊN: Hũ ruốc của mẹ, suýt mất 158 triệu
+TÊN: Đổ 50 triệu chạy quảng cáo, sao quán vẫn vắng tanh?
 NHẠC: tươi
 
-CẢNH: phòng khách, đêm | Nam, Mẹ
-CẬN: vali mở
-Nam (lo): Mẹ ơi, con đi học, chứ có đi mở quán đâu?
-Mẹ (cười): Bên đấy làm gì có ruốc mẹ làm!
-BẢNG: Vali mẹ xếp cho tôi
-KỂ: Đêm trước hôm bay, mẹ xếp vali cho tôi.
-+ Quần áo của con = 3 cân
-+ Ruốc mẹ rang = 4 cân
-+ Xúc xích, giò = 5 cân
-KỂ: Quần áo ba cân. Còn lại, toàn đồ ăn.
-+ *Mẹ giấu thêm = không khai
-KỂ: Chưa kể mấy gói mẹ giấu, không chịu khai.
+CẢNH: cửa hàng tiện lợi | Nam, Tuấn
+Nam (lo): Mày ơi, tháng này tao đổ năm mươi triệu chạy quảng cáo mà khách vẫn lèo tèo!
+Tuấn (ngạc nhiên, chốt): Năm mươi triệu đấy á? Hay mày bấm nhầm nút quyên góp cho nền tảng?
 
-CẢNH: sân bay | Nam, Mẹ, Tư vấn
-KỂ: Ra sân bay, anh ở trung tâm hỏi lại lần cuối.
-Tư vấn (nghiêm): Trong vali có ruốc, giò, xúc xích gì không em?
-ĐẾM: 3
-KỂ: Tôi nhìn mẹ. Mẹ nhìn đi chỗ khác.
-Mẹ (lo): Có tí ruốc thôi. Cô hút chân không rồi mà!
-Tư vấn (lo, lắc đầu): Hút chân không cũng cấm cô ơi!
-THẺ: Mang thịt lợn vào Đài Loan | Phạt 200.000 Đài tệ | Khoảng 158 triệu đồng
-KỂ: Mang thịt lợn từ Việt Nam sang, lần đầu đã phạt hai trăm nghìn Đài tệ.
-Mẹ (ngạc nhiên, giật mình): 158 TRIỆU?!
-KỂ: Không nộp được phạt, có khi còn bị trả về.
+BẢNG: 50 triệu quảng cáo đi đâu? | ghi chú: Minh họa thực tế
+KỂ: Tôi mở trình quản lý chiến dịch ra xem lại từng khoản chi trong tháng.
++ Chạy tương tác rộng = -25 triệu
++ Giảm giá sốc lấy khách lạ = -18 triệu
+KỂ: Tiền toàn đổ vào người xem cho vui và khách săn khuyến mãi một lần rồi đi.
++ *Khách quay lại mua = gần như bằng 0
+KỂ: Hết khuyến mãi là cửa hàng lại vắng hoe như chùa bà đanh.
 
-DANH SÁCH: Sang Đài Loan, đừng mang
-+ ✗ Ruốc, giò, xúc xích
-+ ✗ Mì gói có thịt
-+ ✗ Trái cây tươi
-KỂ: Ruốc, giò, xúc xích. Mì gói có thịt. Trái cây tươi. Đừng mang.
-DẤU: Hỏi trước khi bay
-KỂ: Không chắc món nào, thì hỏi trước khi bay.
+CẢNH: văn phòng | Nam, Tư vấn
+[Tư vấn: làm việc]
+Nam (buồn): Em cứ tưởng bơm càng nhiều tiền quảng cáo thì đơn càng nổ chứ anh?
+Tư vấn (cười): Quảng cáo chỉ là cái loa thôi. Nội dung chưa trúng nỗi đau thì loa càng to càng tốn điện!
 
-CẢNH: sân bay | Nam, Mẹ
-[Mẹ: ngồi, buồn]
-[Nam: buồn]
-KỂ: Mẹ ngồi xuống, lấy ra từng gói một.
-CẬN: hũ ruốc
-KỂ: Đến hũ ruốc, mẹ cầm mãi mới chịu bỏ.
-Mẹ (buồn): Thế sang đấy, con ăn cái gì?
-KỂ (lặng): Tôi quay đi, vờ xem giờ bay.
+THẺ: Bẫy đốt tiền quảng cáo | Chưa có chân dung khách hàng | Video 3 giây đầu lan man | Không có kịch bản chăm sóc lại
+KỂ: Anh chuyên gia ở MediaTop chỉ ra đúng ba lỗ hổng khiến ngân sách *bốc hơi* mỗi ngày.
 
-CẢNH: ký túc xá, đêm | Nam
-[Nam: buồn]
-KỂ: Đêm đầu tiên, tôi mở vali. Chỗ để ruốc, giờ là một tờ giấy.
-CẬN: công thức rang ruốc
-KỂ: Mẹ ghi cách rang ruốc. Chữ thật to, sợ tôi đọc không ra.
+DANH SÁCH: 3 bước xoay chuyển chiến dịch
++ ✗ Tắt ngay các nhóm quảng cáo nhắm quá rộng
++ ✓ Quay video ngắn giải quyết đúng vấn đề khách cần
++ ✓ Thu thập thông tin và chăm sóc khách cũ đa kênh
+KỂ: Tuần đó, tôi tắt hết quảng cáo lan man, tập trung quay video ngắn thực tế và xây phễu chăm sóc khách bài bản.
+DẤU: Đúng người đúng thông điệp
+KỂ: Ngân sách giảm một nửa nhưng lượng khách nhắn hỏi mua thật lại tăng gấp đôi.
 
-CẢNH: ký túc xá, đêm + phòng khách | Nam, Mẹ
-[Nam: gọi điện, buồn]
-[Mẹ: gọi điện]
-Nam (buồn): Con mua thịt bên này, rang thử rồi. Cháy đen mẹ ạ.
-Mẹ (ấm áp): Cháy à? Thế là giống mẹ rồi.
-KỂ: Vali bớt đi chín cân. Mà sao, vẫn thấy nặng.
+CẢNH: cửa hàng tiện lợi | Nam, Tuấn
+[Nam: đếm tiền, cười]
+Tuấn (cười): Ái chà, nay đơn về đều rồi nhé, tối khao tao chầu cà phê đi!
+Nam (cười): Làm Marketing đúng bài bản, đỡ đau tim hẳn mày ạ!
 
-KẾT: Thương con, | thì hỏi luật trước. | Mẹ bạn từng giấu gì vào vali?
-NGUỒN: Hải quan Đài Bắc và Cục Kiểm dịch động thực vật Đài Loan (mang sản phẩm thịt lợn từ vùng có dịch tả lợn châu Phi: lần đầu phạt 200.000 Đài tệ, kể cả hàng hút chân không). Tỷ giá khoảng 790đ, tháng 12/2026.
+KẾT: Đừng đốt tiền theo cảm tính, | hãy làm Marketing bằng chiến lược. | Bạn từng mất bao nhiêu học phí chạy quảng cáo rồi?
 
-CHỮ BÌA: Hũ ruốc của mẹ | 158 triệu
+CHỮ BÌA: Đổ 50 triệu quảng cáo | sao vẫn vắng khách?
+
 BÀI FACEBOOK:
-“Có tí ruốc thôi. Cô hút chân không rồi mà!”
+ĐỔ 50 TRIỆU CHẠY QUẢNG CÁO, SAO CỬA HÀNG VẪN VẮNG TANH?
 
-Đêm trước hôm bay, mẹ xếp vali cho con. Quần áo ba cân, còn lại toàn đồ ăn. Mẹ chỉ sợ con sang bên đấy đói.
+“Mày ơi, tháng này tao đổ năm mươi triệu chạy quảng cáo mà khách vẫn lèo tèo!”
+“Hay mày bấm nhầm nút quyên góp cho nền tảng?”
 
-May mà ra đến sân bay, anh ở trung tâm hỏi lại một câu. Mang ruốc, giò, xúc xích thịt lợn từ Việt Nam vào Đài Loan, lần đầu đã bị phạt 200.000 Đài tệ, khoảng 158 triệu đồng. Hút chân không cũng không được.
+Rất nhiều chủ kinh doanh nghĩ rằng cứ tăng ngân sách quảng cáo là đơn hàng sẽ tự khắc tăng theo. Nhưng thực tế, quảng cáo chỉ là chiếc loa khuếch đại: nếu thông điệp nội dung chưa chạm đúng nỗi đau và tệp khách hàng chưa chuẩn, loa càng to càng tốn chi phí.
 
-Mẹ thương con, chẳng sai chút nào. Chỉ là luật bên ấy khác nhà mình. Ai sắp bay, hoặc sắp tiễn con đi, lưu lại giúp mình nhé.
+Cùng MediaTop điểm lại 3 bước tối ưu chuyển đổi đa nền tảng qua câu chuyện ngắn trong video nhé!
 
-Mẹ bạn từng giấu gì vào vali?
+Bạn đã từng tốn khoản "học phí" nào nhớ đời khi tự chạy quảng cáo chưa? Chia sẻ dưới phần bình luận nhé!
 
-#chuyenduhoc #duhocdailoan #duhocsinh #me #nguoique
+Nhân vật và câu chuyện được minh họa từ tình huống kinh doanh thực tế.
+MediaTop – Đồng hành cùng doanh nghiệp phát triển Marketing đa nền tảng.
+
+#mediatop #marketing #kinhdoanh #quangcao #xaykenh
+
 BÀI TIKTOK:
-Hũ ruốc đắt nhất đời mẹ: 158 triệu 😢 Sắp bay sang Đài Loan thì lưu lại #chuyenduhoc #duhocdailoan #duhocsinh #me
+Đổ 50 triệu chạy quảng cáo mà quán vẫn vắng, hóa ra sai ngay từ bước đầu tiên! Bạn có đang mắc lỗi này không? #mediatop #marketing #kinhdoanh #quangcao #xaykenh
+
 BÀI YOUTUBE:
-TIÊU ĐỀ: Hũ ruốc của mẹ suýt mất 158 triệu | Đừng mang gì sang Đài Loan?
-Mẹ giấu ruốc, giò, xúc xích vào vali cho con đi du học Đài Loan, không biết rằng mang thịt lợn vào đây sẽ bị phạt 200.000 Đài tệ ngay lần đầu. Một câu chuyện người que về tình mẹ, và một điều ai sắp bay cũng nên biết.
-Nhân vật và câu chuyện được hư cấu.
-#duhocdailoan #chuyenduhoc #duhocsinh #shorts
-BÌNH LUẬN GHIM: Mẹ bạn từng giấu món gì vào vali? Kể để mọi người cùng nhớ nhà nào.
+TIÊU ĐỀ: Đổ 50 triệu chạy quảng cáo, sao quán vẫn vắng tanh? | MediaTop
+
+Rất nhiều chủ shop và doanh nghiệp nhỏ đốt hàng chục triệu mỗi tháng cho quảng cáo nhưng không ra đơn bền vững vì bỏ qua 3 trụ cột cốt lõi của Marketing đa nền tảng.
+
+Bạn đang gặp khó khăn ở khâu làm nội dung hay tối ưu quảng cáo? Bình luận để MediaTop giải đáp nhé!
+
+MediaTop – Marketing For A Bigger Tomorrow. Đăng ký kênh để xem thêm các bài học kinh doanh & truyền thông thực chiến.
+
+#mediatop #marketing #kinhdoanh #xaykenh #shorts
+
+BÌNH LUẬN GHIM:
+Doanh nghiệp của bạn đang gặp khó nhất ở khâu làm nội dung xây kênh hay tối ưu chi phí quảng cáo? Để lại bình luận để đội ngũ MediaTop chia sẻ giải pháp nhé! 👇

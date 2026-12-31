@@ -1,56 +1,42 @@
-TÊN: Ba năm ở Đài, một ngày về làng
+TÊN: Video mười triệu lượt xem, mà không bán được đơn nào
 KIỂU: phim
 NHẠC: nhẹ
 
-CẢNH: xưởng Đài Loan | Nam
+CẢNH: văn phòng, đêm | Nam
 [Nam: làm việc, mệt]
-KỂ: Ba năm ở Đài, hôm nào gọi về, tôi cũng bảo *con khỏe*.
-[Nam: lau mồ hôi, mệt]
-KỂ: Tan ca mười giờ đêm, áo ướt hai lần.
+KỂ: Ba tháng xây kênh, hôm nào tôi cũng thức quay tới *khuya muộn*.
+[Nam: xem điện thoại, ngạc nhiên]
+KỂ: Rồi một sáng thức dậy, video nhảy lên hai triệu lượt xem.
 
-CẢNH: chuyến tàu đêm | Nam
-[Nam: nắm tay vịn, buồn]
-KỂ: Chuyến tàu cuối, cả toa chỉ có mình tôi.
+CẢNH: cửa hàng tiện lợi | Nam, Tuấn
+[Nam: cười]
+Nam (cười): Tuấn ơi, nhập gấp đôi hàng đi, kênh mình lên xu hướng rồi!
+Tuấn (ngạc nhiên): Thật á? Thế sáng giờ nổ mấy trăm đơn rồi?
+[Nam: xem điện thoại, buồn]
+Nam (buồn, chốt): Hai triệu người xem… mà hỏi mua đúng không người!
 
-CẢNH: phòng trọ ở Đài Loan, đêm | Nam
-[Nam: ăn mì]
-KỂ: Bữa tối là bát mì gói, ăn cho xong.
+BẢNG: Kết quả 1 tuần lên xu hướng | ghi chú: Số liệu minh họa VND
++ Chi phí quay, đạo cụ = -6.500.000
+KỂ: Bỏ hơn sáu triệu thuê đồ, dựng cảnh bắt trend nhảy nhót.
++ Nhập thêm hàng tồn = -25.000.000
+KỂ: Ôm thêm hai mươi lăm triệu tiền hàng chờ khách chốt.
++ Doanh thu từ video = 0
+KỂ: Cuối cùng người ta chỉ vào cười rồi lướt đi mất.
 
-CẢNH: ký túc xá, đêm + bếp nhà quê | Nam, Mẹ
-[Nam: gọi điện, cười]
-[Mẹ: gọi điện]
-Mẹ (ấm áp): Con ăn cơm chưa?
-Nam (cười): Con ăn rồi. Có cả canh cá mẹ ạ.
-KỂ: Mẹ im một lúc.
-Mẹ (ấm áp, chốt): Canh cá mà mẹ nghe tiếng xé gói mì?
+CẢNH: văn phòng | Nam, Tư vấn
+[Nam: ngồi, buồn]
+KỂ: Tôi mang kênh sang văn phòng MediaTop nhờ mổ xẻ nguyên nhân.
+Tư vấn (cười): Em làm video giải trí thì hút người xem vui, chứ có hút người cần mua hàng đâu!
 
-BẢNG: Một tháng của tôi | ghi chú: Ví dụ, đơn vị Đài tệ
-+ Lương làm thêm = 15.680
-+ Ăn, ở, bảo hiểm = -12.326
-KỂ: Làm thêm hai mươi giờ một tuần, trừ ăn, trừ ở.
-+ Còn lại = 3.354
-KỂ: Còn hơn ba nghìn Đài tệ, tôi bỏ riêng vào phong bì.
+CẢNH: văn phòng | Nam
+[Nam: làm việc, cười]
+KỂ: Tôi đổi hướng, quay đúng quy trình sản phẩm và giải đáp thắc mắc thật của khách.
 
-CẢNH: sân bay | Nam
-[Nam: kéo vali đi]
-KỂ: Ra trường, tôi mua *vé một chiều* về nhà.
+CẢNH: cửa hàng tiện lợi | Nam, Tuấn
+[Tuấn: bê thùng]
+[Nam: đếm tiền, cười]
+KỂ: Video mới chỉ hai mươi nghìn lượt xem, nhưng tin nhắn đặt hàng nổ *liên tục*.
+Tuấn (cười): Ít người xem hơn mà đóng hàng mỏi tay thế này mới sướng!
 
-CẢNH: cổng làng, chiều | Nam
-[Nam: đạp xe, cười]
-KỂ: Từ bến xe về, tôi mượn cái xe đạp cũ.
-KỂ: Đường làng vẫn thế, chỉ có tôi là khác.
-
-CẢNH: sân nhà quê | Mẹ
-[Mẹ: phơi đồ]
-KỂ: Mẹ đang phơi đồ. Chưa biết gì cả.
-
-CẢNH: sân nhà quê | Mẹ, Nam
-[Nam: cười, vẫy tay]
-Nam (cười): Mẹ ơi, con về rồi!
-Mẹ (ngạc nhiên, giật mình): Ơ… thằng Nam!
-[Nam: ôm mẹ]
-KỂ: Tôi định nói nhiều lắm. Cuối cùng chẳng nói được câu nào.
-Mẹ (ấm áp): Ăn cơm chưa con?
-
-KẾT: Đi xa mấy năm, | mẹ vẫn hỏi một câu. | Mẹ bạn hay hỏi câu gì?
-NGUỒN: Con số trong bảng chỉ là ví dụ, tính theo hai mươi giờ làm thêm một tuần.
+KẾT: Triệu view không bằng đúng tệp, | làm nội dung phải ra chuyển đổi. | Kênh của bạn đang hút người xem hay người mua?
+CHỮ BÌA: Hai triệu lượt xem | không ra một đơn!

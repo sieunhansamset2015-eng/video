@@ -9,7 +9,7 @@ import SUA_CANH from './sua_canh.html';     // bảng sửa từng cảnh
 import CHUNG from './chung.html';           // thanh chuyển phần mềm, lưu vào Ảnh, xem phim trong trang: dùng chung cho mọi trang
 
 const WF = 'render.yml';
-const KC_WF = 'ke-chuyen.yml';        // phim người que (kênh Chuyện du học)
+const KC_WF = 'ke-chuyen.yml';        // phim người que MediaTop
 const PH_WF = 'phim-hay.yml';         // phim hoạt hình 2D, máy dựng ở kho kenhgt247/Phim-hay
 const AM_WF = 'anime.yml';            // phim anime vẽ bằng code, máy dựng ở anime/
 const KT_WF = 'kich-tinh.yml';        // phim kịch tính (tổng tài, thần y, xuyên không), máy dựng ở tong_tai/
@@ -219,6 +219,15 @@ const PH_SCENES = ['Sân bay B7', 'Sân nhà', 'Phòng khách', 'Bếp nhà', 'P
   'Thư viện', 'Ký túc xá', 'Văn phòng du học', 'Căng tin', 'Chợ đêm', 'Nhà hàng', 'Bếp nhà hàng', 'Cửa hàng tiện lợi', 'Tàu điện',
   'Đường phố', 'Bệnh viện', 'Ngân hàng', 'Công viên', 'Đón taxi', 'Lễ tốt nghiệp', 'Chợ Tết'];
 const PH_BRAND = 'MEDIATOP';
+const PH_SAMPLE = `TÊN: Đơn hàng lớn đầu tiên
+CẢNH: Cửa hàng tiện lợi
+Nam (lo lắng): Cả tuần khai trương vắng khách, chắc con phải xem lại cách làm truyền thông thôi.
+Nam (điện thoại, cười): Alo mẹ ạ! Video giới thiệu sản phẩm mới lên xu hướng, sáng giờ khách đặt kín đơn rồi!
+CẢNH: Bếp nhà
+Mẹ (ngạc nhiên): Thật hả con? Thế đã kịp ăn uống gì chưa đấy?
+Bố (chỉ tay): Cứ làm ăn uy tín, giữ đúng chất lượng với khách là bền nhất con ạ.
+CẢNH: Cửa hàng tiện lợi
+Nam (cười): Vâng ạ! Đóng xong đợt hàng này cuối tuần con về ăn cơm với bố mẹ nhé!`;
 const PH_USER = 'phim_hay/nhan_vat';
 function phRaw(env, path) {
   return fetch(`https://raw.githubusercontent.com/kenhgt247/Phim-hay/${env.PH_REF || 'main'}/phim3/${path}`, { cf: { cacheTtl: 300 } });
@@ -366,8 +375,7 @@ export default {
         return new Response(r.body, { headers: { 'content-type': 'image/jpeg', 'cache-control': 'private, max-age=604800' } });
       }
       if (p === '/ph/mau.txt') {
-        const r = await phRaw(env, 'MAU.txt');
-        return new Response(r.ok ? r.body : '', { headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'private, max-age=300' } });
+        return new Response(PH_SAMPLE, { headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' } });
       }
       if (p === '/api/ph/tao' && req.method === 'POST') {
         const d = await req.json();
