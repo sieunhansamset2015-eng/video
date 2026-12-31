@@ -2,3 +2,8 @@ out/
 __pycache__/
 *.pyc
 job.json
+.venv/
+ra_thu/
+video_xuat/
+ph/
+ph_data/
